@@ -1,7 +1,7 @@
 import { serviceMetadata } from "@/lib/serviceMetadata";
 import DrywallGuide from "@/components/DrywallGuide";
 
-export const metadata = serviceMetadata("Cartongesso su misura a Busca e Cuneo", "Cartongesso su misura a Busca e Cuneo: nicchie, pareti TV, librerie e soluzioni con LED progettate sulle misure della stanza. Preventivo gratuito, risposta entro 24 ore.", "cartongesso-su-misura");
+export const metadata = serviceMetadata("Cartongesso su misura a Busca e Cuneo", "Cartongesso su misura a Busca e Cuneo: nicchie, pareti TV, librerie e soluzioni con LED progettate per i tuoi spazi. Preventivo gratuito.", "cartongesso-su-misura");
 
 export default function Page() {
   return <DrywallGuide title={["Cartongesso su misura a Busca e Cuneo", "Bespoke drywall in Busca and Cuneo"]} intro={["Nicchie, pareti TV e soluzioni in cartongesso progettate sulle misure della stanza.", "Custom niches, TV walls and drywall features designed around the room."]} sections={[

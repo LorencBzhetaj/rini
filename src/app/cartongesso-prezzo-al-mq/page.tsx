@@ -1,7 +1,7 @@
 import { serviceMetadata } from "@/lib/serviceMetadata";
 import DrywallGuide from "@/components/DrywallGuide";
 
-export const metadata = serviceMetadata("Cartongesso: prezzo al mq e preventivo a Busca e Cuneo", "Cartongesso prezzo al mq a Busca e Cuneo: cosa incide sul costo di pareti e controsoffitti e cosa inviare per un preventivo gratuito. Risposta entro 24 ore.", "cartongesso-prezzo-al-mq");
+export const metadata = serviceMetadata("Cartongesso: prezzi al mq a Busca e Cuneo", "Cartongesso prezzo al mq a Busca e Cuneo: cosa incide sul costo di pareti e controsoffitti e cosa inviare per un preventivo gratuito. Risposta entro 24 ore.", "cartongesso-prezzo-al-mq");
 
 export default function Page() {
   return <DrywallGuide title={["Cartongesso: prezzo al mq e preventivo a Busca e Cuneo", "Drywall cost per square metre in Busca and Cuneo"]} intro={["Come si calcola un preventivo per pareti e controsoffitti in cartongesso.", "How quotes for drywall partitions and ceilings are calculated."]} sections={[

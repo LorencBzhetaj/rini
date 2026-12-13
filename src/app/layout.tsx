@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     template: "%s | M.B Cartongesso",
   },
   description:
-    "Cartongessista a Busca e Cuneo: oltre 10 anni e 200+ progetti. Controsoffitti, pareti divisorie e pareti attrezzate in cartongesso, anche con LED. Preventivo gratuito.",
+    "Cartongessista a Busca e Cuneo: controsoffitti, pareti divisorie e pareti attrezzate in cartongesso, anche con LED. Preventivo gratuito.",
   authors: [{ name: "M.B Cartongesso" }],
   creator: "M.B Cartongesso",
   publisher: "M.B Cartongesso",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     siteName: "M.B Cartongesso",
     title: "M.B Cartongesso – Cartongessista a Busca e Cuneo",
     description:
-      "Cartongessista a Busca e Cuneo: oltre 10 anni e 200+ progetti. Controsoffitti, pareti divisorie e pareti attrezzate in cartongesso, anche con LED. Preventivo gratuito.",
+      "Cartongessista a Busca e Cuneo: controsoffitti, pareti divisorie e pareti attrezzate in cartongesso, anche con LED. Preventivo gratuito.",
     images: [
       {
         url: "/images/og-image.jpg",
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "M.B Cartongesso – Cartongessista a Busca e Cuneo",
     description:
-      "Cartongessista a Busca e Cuneo: oltre 10 anni e 200+ progetti. Controsoffitti, pareti divisorie e pareti attrezzate in cartongesso, anche con LED. Preventivo gratuito.",
+      "Cartongessista a Busca e Cuneo: controsoffitti, pareti divisorie e pareti attrezzate in cartongesso, anche con LED. Preventivo gratuito.",
     images: ["/images/og-image.jpg"],
   },
   icons: {

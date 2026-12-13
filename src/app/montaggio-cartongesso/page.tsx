@@ -1,7 +1,7 @@
 import { serviceMetadata } from "@/lib/serviceMetadata";
 import DrywallGuide from "@/components/DrywallGuide";
 
-export const metadata = serviceMetadata("Montaggio cartongesso a Busca e Cuneo", "Montaggio cartongesso a Busca, Cuneo e provincia: pareti divisorie, contropareti e controsoffitti, dal tracciamento a stuccatura e finitura. Preventivo gratuito in 24 ore.", "montaggio-cartongesso");
+export const metadata = serviceMetadata("Montaggio cartongesso a Busca e Cuneo", "Montaggio cartongesso a Busca e Cuneo: pareti divisorie, contropareti e controsoffitti, dalla posa alla stuccatura. Preventivo gratuito.", "montaggio-cartongesso");
 
 export default function Page() {
   return <DrywallGuide title={["Montaggio cartongesso a Busca e Cuneo", "Drywall installation in Busca and Cuneo"]} intro={["Posa di pareti divisorie, contropareti e controsoffitti in cartongesso.", "Installation of drywall partitions, wall linings and suspended ceilings."]} sections={[
