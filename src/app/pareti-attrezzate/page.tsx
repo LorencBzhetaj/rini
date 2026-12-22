@@ -21,7 +21,7 @@ export default function Page() {
       galleryImages={[
         { src: "/uploads/fotocover_image.png", alt: "Parete attrezzata con LED — M.B Cartongesso" },
         { src: "/uploads/paretti1.png", alt: "Parete TV in cartongesso con retroilluminazione LED" },
-        { src: "/uploads/parete2.png", alt: "Libreria in cartongesso con nicchie illuminate" },
+        { src: "/uploads/parete2.png", alt: "Parete TV in cartongesso con pannello a rilievo e mensola bassa" },
         { src: "/uploads/parete3.png", alt: "Pannello decorativo con LED integrato Busca" },
         { src: "/uploads/parete4.png", alt: "Parete attrezzata soggiorno Cuneo Piemonte" },
         { src: "/uploads/pareti5.png", alt: "Parete TV con illuminazione LED indiretta" },
