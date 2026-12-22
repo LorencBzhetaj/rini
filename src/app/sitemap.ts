@@ -1,4 +1,5 @@
 import { MetadataRoute } from "next";
+import { projectPageList } from "@/lib/projectPages";
 
 const BASE_URL = "https://www.mbcartongesso.com";
 
@@ -13,5 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/cartongesso-su-misura` },
     { url: `${BASE_URL}/montaggio-cartongesso` },
     { url: `${BASE_URL}/cartongesso-prezzo-al-mq` },
+    { url: `${BASE_URL}/lavori` },
+    ...projectPageList().map(({ project }) => ({ url: `${BASE_URL}/lavori/${project.slug}` })),
   ];
 }

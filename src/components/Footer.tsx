@@ -12,6 +12,7 @@ const SERVICE_LINKS = [
   { href: "/cartongesso-su-misura", it: "Cartongesso su misura", en: "Bespoke drywall" },
   { href: "/montaggio-cartongesso", it: "Montaggio cartongesso", en: "Drywall installation" },
   { href: "/cartongesso-prezzo-al-mq", it: "Cartongesso: prezzo al mq", en: "Drywall cost per m²" },
+  { href: "/lavori", it: "Lavori realizzati", en: "Completed projects" },
 ];
 
 export default function Footer() {
