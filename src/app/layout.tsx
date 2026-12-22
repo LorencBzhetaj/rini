@@ -19,6 +19,7 @@ export const metadata: Metadata = {
   authors: [{ name: "M.B Cartongesso" }],
   creator: "M.B Cartongesso",
   publisher: "M.B Cartongesso",
+  verification: { other: { "msvalidate.01": "1461B44438278B1E43AE34CFB4C8FC42" } },
   robots: {
     index: true,
     follow: true,
