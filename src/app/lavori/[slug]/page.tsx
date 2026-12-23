@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!entry) return {};
   const { project, info } = entry;
   const firstSentence = project.descIT.split(". ")[0].replace(/\.?$/, ".");
-  return serviceMetadata(info.seoTitleIT, `${firstSentence} Lavoro di M.B Cartongesso, cartongessista a Busca e Cuneo.`, `lavori/${slug}`);
+  return serviceMetadata(`${info.seoTitleIT} a ${info.city}`, `${firstSentence} Lavoro realizzato a ${info.city} da M.B Cartongesso.`, `lavori/${slug}`);
 }
 
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {

@@ -1,8 +1,11 @@
 "use client";
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import Navbar from "@/components/Navbar";
 import { serviceFaqs } from "@/lib/serviceFaqs";
+import { serviceDetails } from "@/lib/serviceDetails";
+import { projectPageList } from "@/lib/projectPages";
 import Footer from "@/components/Footer";
 import Contact from "@/components/Contact";
 import { WHATSAPP_URL } from "@/lib/data";
@@ -45,6 +48,10 @@ export default function ServicePage({
   const benefits = benefitsEN
     ? benefitsIT.map((b, i) => t(b, benefitsEN[i] ?? b))
     : benefitsIT;
+
+  const details = serviceDetails[serviceName] ?? [];
+  const pathname = usePathname();
+  const localProjects = projectPageList().filter(({ info }) => info.service.href === pathname);
 
   return (
     <>
@@ -165,6 +172,26 @@ export default function ServicePage({
                   </div>
                 ))}
               </div>
+            </div>
+          </section>
+        )}
+
+        {(details.length > 0 || localProjects.length > 0) && (
+          <section className="service-details">
+            <div style={{ maxWidth: "900px", margin: "0 auto" }}>
+              {details.map((d) => (
+                <div key={d.hIT}>
+                  <h2>{t(d.hIT, d.hEN)}</h2>
+                  <p>{t(d.pIT, d.pEN)}</p>
+                </div>
+              ))}
+              {localProjects.map(({ project, info }) => (
+                <div key={project.slug}>
+                  <h2>{t(`${info.seoTitleIT} a ${info.city}`, `${info.seoTitleEN} in ${info.city}`)}</h2>
+                  <p>{t(project.descIT, project.descEN)}</p>
+                  <Link className="text-link" href={`/lavori/${project.slug}`}>{t("Guarda il lavoro", "See the project")} →</Link>
+                </div>
+              ))}
             </div>
           </section>
         )}

@@ -9,9 +9,6 @@ const SERVICE_LINKS = [
   { href: "/frame-led-geometrici", it: "Frame LED geometrici", en: "Geometric LED frames" },
   { href: "/illuminazione-lineare", it: "Illuminazione lineare LED", en: "Linear LED lighting" },
   { href: "/cartongesso-residenziale", it: "Pareti in cartongesso", en: "Drywall partitions" },
-  { href: "/cartongesso-su-misura", it: "Cartongesso su misura", en: "Bespoke drywall" },
-  { href: "/montaggio-cartongesso", it: "Montaggio cartongesso", en: "Drywall installation" },
-  { href: "/cartongesso-prezzo-al-mq", it: "Cartongesso: prezzo al mq", en: "Drywall cost per m²" },
   { href: "/lavori", it: "Lavori realizzati", en: "Completed projects" },
 ];
 

@@ -242,8 +242,8 @@ export const whyCards = [
     num: "iv",
     titleIT: "Preventivo Trasparente",
     titleEN: "Full Transparency",
-    descIT: "Preventivo dettagliato e gratuito. Nessun costo nascosto, nessuna sorpresa. Comunicazione diretta e onesta in ogni fase.",
-    descEN: "Detailed and free quote. No hidden costs, no surprises. Direct and honest communication at every stage.",
+    descIT: "Preventivo dettagliato e gratuito. Nessuna sorpresa. Comunicazione diretta e onesta in ogni fase.",
+    descEN: "Detailed and free quote. No surprises. Direct and honest communication at every stage.",
   },
   {
     num: "v",

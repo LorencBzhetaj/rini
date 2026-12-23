@@ -27,7 +27,7 @@ export default function ProjectPage({ slug }: { slug: string }) {
           <span>{t(project.titleIT, project.titleEN)}</span>
         </nav>
         <p className="eyebrow">{t(project.catIT, project.catEN)} · M.B Cartongesso</p>
-        <h1 style={{ fontFamily: "var(--font-display), serif", fontSize: "clamp(2.3rem, 5.5vw, 4.4rem)", lineHeight: 1.1, margin: "1rem 0" }}>{t(info.seoTitleIT, info.seoTitleEN)}</h1>
+        <h1 style={{ fontFamily: "var(--font-display), serif", fontSize: "clamp(2.3rem, 5.5vw, 4.4rem)", lineHeight: 1.1, margin: "1rem 0" }}>{t(`${info.seoTitleIT} a ${info.city}`, `${info.seoTitleEN} in ${info.city}`)}</h1>
         <p style={{ maxWidth: "68ch", fontSize: "1.05rem", lineHeight: 1.8 }}>{t(project.descIT, project.descEN)}</p>
 
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 340px), 1fr))", gap: "1.5rem", marginTop: "2.5rem" }}>
@@ -44,6 +44,7 @@ export default function ProjectPage({ slug }: { slug: string }) {
           <dl style={{ display: "grid", gridTemplateColumns: "max-content 1fr", gap: ".5rem 1.5rem", margin: 0 }}>
             <dt style={{ color: "var(--text-muted)" }}>{t("Ambiente", "Space")}</dt><dd style={{ margin: 0 }}>{t(catIT.type, catEN.type)}</dd>
             {catIT.year && <><dt style={{ color: "var(--text-muted)" }}>{t("Anno", "Year")}</dt><dd style={{ margin: 0 }}>{catIT.year}</dd></>}
+            <dt style={{ color: "var(--text-muted)" }}>{t("Luogo", "Location")}</dt><dd style={{ margin: 0 }}>{info.city} (Cuneo)</dd>
             <dt style={{ color: "var(--text-muted)" }}>{t("Servizio", "Service")}</dt><dd style={{ margin: 0 }}><Link className="text-link" href={info.service.href}>{t(info.service.it, info.service.en)} →</Link></dd>
           </dl>
           <p style={{ marginTop: "1.5rem" }}>{t("Hai un progetto simile? Inviaci misure e foto dello spazio: ti rispondiamo entro 24 ore con una valutazione e un preventivo gratuito.", "Planning something similar? Send us measurements and photos of the space: we reply within 24 hours with an assessment and a free quote.")}</p>

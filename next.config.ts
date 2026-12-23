@@ -14,6 +14,10 @@ const nextConfig: NextConfig = {
         destination: "https://www.mbcartongesso.com/:path*",
         permanent: true,
       },
+      // Thin guide pages merged into the main service pages (Dec 2026).
+      { source: "/cartongesso-su-misura", destination: "/pareti-attrezzate", permanent: true },
+      { source: "/montaggio-cartongesso", destination: "/cartongesso-residenziale", permanent: true },
+      { source: "/cartongesso-prezzo-al-mq", destination: "/cartongesso-residenziale", permanent: true },
     ];
   },
   async headers() {
