@@ -3,6 +3,7 @@ import { Cormorant_Garamond, DM_Sans } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 import { LangProvider } from "@/lib/LangContext";
+import LeadTracker from "@/components/LeadTracker";
 
 const BASE_URL = "https://www.mbcartongesso.com";
 const displayFont = Cormorant_Garamond({ subsets: ["latin"], weight: ["400", "500", "600"], style: ["normal", "italic"], variable: "--font-display", display: "swap" });
@@ -184,6 +185,7 @@ export default function RootLayout({
           gtag('config', 'G-RD2N0DV1T9');
         `}</Script>
         <a className="skip-link" href="#main-content">Vai al contenuto</a>
+        <LeadTracker />
         <LangProvider>
           {children}
         </LangProvider>
