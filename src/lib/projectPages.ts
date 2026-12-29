@@ -9,6 +9,8 @@ type Text = { it: string; en: string };
 export interface ProjectPageInfo {
   id: number;
   city: string;
+  /** Shorter <title> for search results, when H1 plus city is too long. */
+  metaTitleIT?: string;
   seoTitleIT: string;
   seoTitleEN: string;
   service: { href: string; it: string; en: string };
@@ -25,6 +27,7 @@ export const projectPages: ProjectPageInfo[] = [
   {
     id: 3,
     city: "Busca",
+    metaTitleIT: "Soggiorno con LED diagonali a Busca",
     seoTitleIT: "Soggiorno con LED lineari diagonali in cartongesso",
     seoTitleEN: "Living room with diagonal linear LED in drywall",
     service: { href: "/illuminazione-lineare", it: "Illuminazione lineare LED a incasso", en: "Recessed linear LED lighting" },
@@ -54,6 +57,7 @@ export const projectPages: ProjectPageInfo[] = [
   {
     id: 4,
     city: "Busca",
+    metaTitleIT: "Parete TV con LED indiretto a Busca",
     seoTitleIT: "Parete TV in cartongesso con LED indiretto",
     seoTitleEN: "Drywall TV wall with indirect LED",
     service: { href: "/pareti-attrezzate", it: "Pareti attrezzate in cartongesso con LED", en: "Drywall feature walls with LED" },
@@ -112,6 +116,7 @@ export const projectPages: ProjectPageInfo[] = [
   {
     id: 6,
     city: "Busca",
+    metaTitleIT: "Cucina con soffitto LED a cassettoni",
     seoTitleIT: "Cucina con soffitto a cassettoni LED in cartongesso",
     seoTitleEN: "Kitchen with LED coffered drywall ceiling",
     service: { href: "/controsoffitti-led", it: "Controsoffitti in cartongesso, anche con LED", en: "Drywall ceilings, also with LED" },

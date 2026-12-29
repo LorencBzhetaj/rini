@@ -12,7 +12,7 @@ const bodyFont = DM_Sans({ subsets: ["latin"], variable: "--font-body", display:
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
   title: {
-    default: "M.B Cartongesso – Cartongessista a Busca e Cuneo",
+    default: "Cartongessista a Busca e Cuneo | M.B Cartongesso",
     template: "%s | M.B Cartongesso",
   },
   description:
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     locale: "it_IT",
     url: BASE_URL,
     siteName: "M.B Cartongesso",
-    title: "M.B Cartongesso – Cartongessista a Busca e Cuneo",
+    title: "Cartongessista a Busca e Cuneo | M.B Cartongesso",
     description:
       "Cartongessista a Busca e Cuneo: controsoffitti, pareti divisorie e pareti attrezzate in cartongesso, anche con LED. Preventivo gratuito.",
     images: [
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "M.B Cartongesso – Cartongessista a Busca e Cuneo",
+    title: "Cartongessista a Busca e Cuneo | M.B Cartongesso",
     description:
       "Cartongessista a Busca e Cuneo: controsoffitti, pareti divisorie e pareti attrezzate in cartongesso, anche con LED. Preventivo gratuito.",
     images: ["/images/og-image.jpg"],
