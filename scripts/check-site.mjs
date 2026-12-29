@@ -5,7 +5,7 @@ import { request as httpRequest } from 'node:http';
 import { request as httpsRequest } from 'node:https';
 
 // HTTP regression checks against a running production preview; no messages are sent.
-const base = process.argv[2] || 'http://127.0.0.1:3001';
+const base = process.argv[2] || 'http://127.0.0.1:3210';
 const canonicalBase = 'https://www.mbcartongesso.com';
 const paths = ['', '/controsoffitti-led', '/pareti-attrezzate', '/frame-led-geometrici', '/cartongesso-residenziale', '/illuminazione-lineare'];
 const titles = new Set();
@@ -47,18 +47,16 @@ for (const path of paths) {
   }
   if(!path) {
     for(const service of paths.slice(1)) assert(html.includes(`href="${service}"`), 'discoverable service link');
-    assert(html.includes('Lo spazio prende') && html.includes('Cartongesso e illuminazione LED su misura'), 'core content in initial HTML');
-    assert(!/<h1[^>]*opacity:0/.test(html), 'H1 visible before hydration');
+    assert(/<h1[^>]*>Cartongessista(?:<!-- -->)? <span>a Busca e Cuneo<\/span><\/h1>/.test(html), 'home H1 with a real space');
+    assert(html.includes('<video poster="/images/hero-bg.jpg"') && html.includes('src="/videos/hero.mp4"'), 'original video and poster');
     assert(!html.includes('z-index:9999'), 'no blocking loader');
-    assert(!html.includes('<video'), 'video not fetched until user requests it');
-    assert.equal((html.match(/<details>/g) || []).length, 6, 'native album fallback without JavaScript');
-    assert(html.includes('href="/uploads/controfisi8.png"'), 'additional photos have native fallback links');
-    const hero = [...html.matchAll(/<img[^>]+>/g)].map(m=>m[0]).find(img=>img.includes('%2Fimages%2Fhero-bg.jpg'));
-    assert(hero && !hero.includes('loading="lazy"'), 'hero not lazy loaded');
+    for(const slug of ['soggiorno-led-pennello', 'parete-tv-led-indiretto', 'frame-led-geometrici', 'cucina-soffitto-cassettoni']) assert(html.includes(`href="/lavori/${slug}"`), 'project page linked in HTML');
+    for(const id of ['home', 'work', 'services', 'why', 'contact']) assert(html.includes(`id="${id}"`), 'anchor kept');
+    for(const service of ['/controsoffitti-led', '/pareti-attrezzate']) assert(html.includes(`href="${service}#gallery"`), 'collections reachable without JavaScript');
   }
   console.log(`PASS ${path || '/'} — HTTP, metadata, H1, schema, contacts, initial HTML`);
 }
-for(const match of readFileSync('src/lib/data.ts','utf8').matchAll(/"(\/(?:images|uploads|videos)\/[^"\n]+)"/g)) assets.add(match[1]);
+for(const match of readFileSync('src/lib/photos.ts','utf8').matchAll(/"(\/(?:images|uploads|videos)\/[^"\n]+)"/g)) assets.add(match[1]);
 assets.add('/videos/hero.mp4');
 for(const asset of assets) assert(existsSync(join(process.cwd(), 'public', asset.split('?')[0])), `missing local asset ${asset}`);
 console.log(`PASS ${assets.size} referenced public image assets exist`);

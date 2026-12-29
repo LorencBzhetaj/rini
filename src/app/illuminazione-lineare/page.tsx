@@ -1,5 +1,6 @@
 "use client";
 import ServicePage from "@/components/ServicePage";
+import { photos } from "@/lib/photos";
 
 export default function Page() {
   return (
@@ -16,20 +17,14 @@ export default function Page() {
       descriptionEN="Linear LED lighting represents the meeting point between architecture and light. We install flush LED profiles fully recessed into plasterboard — invisible when off and stunning when on. We create straight, diagonal, crossed lines and geometric compositions on flat, sloped or complex ceiling structures."
       benefitsIT={["Profili flush completamente incassati: invisibili da spenti","Soffitti piatti, inclinati e strutturati senza limitazioni","Linee rette, diagonali e incrociate per ogni design","LED CRI 90+ per una resa cromatica naturale e fedele","Sistemi dimmer e CCT per regolare colore e intensità","Installazione pulita e precisa con finiture a regola d'arte"]}
       benefitsEN={["Fully flush recessed profiles: invisible when off","Flat, sloped and structured ceilings without limits","Straight, diagonal and crossed lines for any design","LED CRI 90+ for natural and faithful colour rendering","Dimmer and CCT systems to adjust colour and intensity","Clean and precise installation with perfect finishes"]}
-      heroImage="/uploads/controfisicover.png"
-      heroImageAlt="Profili LED lineari incassati nel soffitto — M.B Cartongesso Busca"
-      galleryImages={[
-        { src: "/images/proj3-cover.jpg", alt: "Profili LED lineari diagonali e luce perimetrale in un soggiorno" },
-        { src: "/images/proj6-cover.jpg", alt: "Profili LED lineari su controsoffitto a livelli in cucina" },
-        { src: "/images/proj2-cover.jpg", alt: "Linee LED a incasso nel controsoffitto di un ingresso con parete TV" },
-      ]}
+      photo={photos.livingCeiling}
+      gallery={[photos.livingWide, photos.kitchenLit, photos.wallEntrance]}
       serviceName="Illuminazione Lineare LED"
-      serviceDescription="Illuminazione lineare LED a incasso a Busca e Cuneo"
       relatedServices={[
-        { href: "/controsoffitti-led", labelIT: "Controsoffitti LED", labelEN: "LED Ceilings", icon: "✦" },
-        { href: "/pareti-attrezzate", labelIT: "Pareti Attrezzate", labelEN: "Feature Walls", icon: "▣" },
-        { href: "/frame-led-geometrici", labelIT: "Frame LED Geometrici", labelEN: "Geometric LED Frames", icon: "◈" },
-        { href: "/cartongesso-residenziale", labelIT: "Cartongesso Residenziale", labelEN: "Residential Plasterboard", icon: "⬡" },
+        { href: "/controsoffitti-led", labelIT: "Controsoffitti LED", labelEN: "LED Ceilings" },
+        { href: "/pareti-attrezzate", labelIT: "Pareti Attrezzate", labelEN: "Feature Walls" },
+        { href: "/frame-led-geometrici", labelIT: "Frame LED Geometrici", labelEN: "Geometric LED Frames" },
+        { href: "/cartongesso-residenziale", labelIT: "Cartongesso Residenziale", labelEN: "Residential Plasterboard" },
       ]}
     />
   );

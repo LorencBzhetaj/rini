@@ -1,64 +1,108 @@
 "use client";
-
-import Image from "next/image";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Contact from "@/components/Contact";
+import Breadcrumb from "@/components/Breadcrumb";
+import PhotoView from "@/components/PhotoView";
+import QuoteLink from "@/components/QuoteLink";
+import { useLightbox } from "@/components/Lightbox";
 import { useLang } from "@/lib/LangContext";
-import { findProjectPage, projectPageList, splitCategory } from "@/lib/projectPages";
+import { ratio } from "@/lib/photos";
+import { findProjectPage, projectPageList, serviceNames, splitCategory, type ProjectEntry } from "@/lib/projectPages";
+
+const BASE_URL = "https://www.mbcartongesso.com";
 
 export default function ProjectPage({ slug }: { slug: string }) {
-  const { t } = useLang();
   const entry = findProjectPage(slug);
-  if (!entry) return null;
-  const { project, info } = entry;
-  const catIT = splitCategory(project.catIT);
-  const catEN = splitCategory(project.catEN);
-  const others = projectPageList().filter((x) => x.project.slug !== slug);
+  return entry ? <Project {...entry} /> : null;
+}
+
+function Project({ project, info }: ProjectEntry) {
+  const { t } = useLang();
+  const title = t(`${info.seoTitleIT} a ${info.city}`, `${info.seoTitleEN} in ${info.city}`);
+  const { openAt, lightbox } = useLightbox(info.photos, title);
+  const category = splitCategory(t(project.catIT, project.catEN));
+  const others = projectPageList().filter((x) => x.project.slug !== project.slug);
+  const [, ...details] = info.photos;
+
+  const figure = (index: number, sizes: string, eager = false) => {
+    const photo = info.photos[index];
+    return (
+      <figure key={photo.src} style={index ? { flexGrow: ratio(photo) * 10 } : undefined}>
+        <a href={photo.src} className="photo-link" onClick={openAt(index)} aria-haspopup="dialog" aria-label={`${t("Vedi la foto intera", "View the full photo")}: ${t(photo.it, photo.en)}`}>
+          <PhotoView photo={photo} sizes={sizes} eager={eager} />
+        </a>
+        <figcaption>{t(photo.it, photo.en)}</figcaption>
+      </figure>
+    );
+  };
+
+  // Mirrors the visible breadcrumb.
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: BASE_URL },
+      { "@type": "ListItem", position: 2, name: "Lavori", item: `${BASE_URL}/lavori` },
+      { "@type": "ListItem", position: 3, name: project.titleIT, item: `${BASE_URL}/lavori/${project.slug}` },
+    ],
+  };
 
   return <>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
     <Navbar />
     <main id="main-content">
-      <section className="section" style={{ paddingTop: "9rem" }}>
-        <nav aria-label="Breadcrumb" style={{ fontSize: ".75rem", letterSpacing: ".12em", textTransform: "uppercase", color: "var(--text-muted)", marginBottom: "1.2rem" }}>
-          <Link href="/" style={{ color: "inherit", textDecoration: "none" }}>Home</Link>{" › "}
-          <Link href="/lavori" style={{ color: "inherit", textDecoration: "none" }}>{t("Lavori", "Work")}</Link>{" › "}
-          <span>{t(project.titleIT, project.titleEN)}</span>
-        </nav>
-        <p className="eyebrow">{t(project.catIT, project.catEN)} · M.B Cartongesso</p>
-        <h1 style={{ fontFamily: "var(--font-display), serif", fontSize: "clamp(2.3rem, 5.5vw, 4.4rem)", lineHeight: 1.1, margin: "1rem 0" }}>{t(`${info.seoTitleIT} a ${info.city}`, `${info.seoTitleEN} in ${info.city}`)}</h1>
-        <p style={{ maxWidth: "68ch", fontSize: "1.05rem", lineHeight: 1.8 }}>{t(project.descIT, project.descEN)}</p>
-
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 340px), 1fr))", gap: "1.5rem", marginTop: "2.5rem" }}>
-          {project.media.filter((m) => m.type === "img").map((m) => <figure key={m.src} style={{ margin: 0 }}>
-            <div style={{ position: "relative", aspectRatio: "4/3", overflow: "hidden", background: "var(--charcoal)" }}>
-              <Image src={m.src} alt={m.alt || t(project.titleIT, project.titleEN)} fill style={{ objectFit: "cover" }} sizes="(max-width: 768px) 100vw, 560px" priority={m.src === project.media[0].src} />
-            </div>
-            {m.alt && <figcaption style={{ fontSize: ".85rem", color: "var(--text-muted)", marginTop: ".6rem" }}>{m.alt}</figcaption>}
-          </figure>)}
-        </div>
-
-        <div style={{ maxWidth: "68ch", marginTop: "3rem" }}>
-          <h2 style={{ fontSize: "1.5rem", marginBottom: ".8rem" }}>{t("Il lavoro in breve", "The project at a glance")}</h2>
-          <dl style={{ display: "grid", gridTemplateColumns: "max-content 1fr", gap: ".5rem 1.5rem", margin: 0 }}>
-            <dt style={{ color: "var(--text-muted)" }}>{t("Ambiente", "Space")}</dt><dd style={{ margin: 0 }}>{t(catIT.type, catEN.type)}</dd>
-            {catIT.year && <><dt style={{ color: "var(--text-muted)" }}>{t("Anno", "Year")}</dt><dd style={{ margin: 0 }}>{catIT.year}</dd></>}
-            <dt style={{ color: "var(--text-muted)" }}>{t("Luogo", "Location")}</dt><dd style={{ margin: 0 }}>{info.city} (Cuneo)</dd>
-            <dt style={{ color: "var(--text-muted)" }}>{t("Servizio", "Service")}</dt><dd style={{ margin: 0 }}><Link className="text-link" href={info.service.href}>{t(info.service.it, info.service.en)} →</Link></dd>
-          </dl>
-          <p style={{ marginTop: "1.5rem" }}>{t("Hai un progetto simile? Inviaci misure e foto dello spazio: ti rispondiamo entro 24 ore con una valutazione e un preventivo gratuito.", "Planning something similar? Send us measurements and photos of the space: we reply within 24 hours with an assessment and a free quote.")}</p>
-        </div>
-
-        <nav aria-label={t("Altri lavori", "More work")} style={{ marginTop: "3rem" }}>
-          <h2 style={{ fontSize: "1.5rem", marginBottom: ".8rem" }}>{t("Altri lavori", "More work")}</h2>
-          <ul style={{ listStyle: "none", padding: 0, display: "flex", flexWrap: "wrap", gap: "0 1.5rem" }}>
-            {others.map(({ project: p, info: i }) => <li key={p.slug} style={{ listStyle: "none" }}><Link className="text-link" href={`/lavori/${p.slug}`}>{t(i.seoTitleIT, i.seoTitleEN)} →</Link></li>)}
-          </ul>
-        </nav>
+      <section className="page-head wrap">
+        <Breadcrumb parent={{ href: "/lavori", label: t("Lavori", "Work") }} current={t(project.titleIT, project.titleEN)} />
+        <h1>{title}</h1>
       </section>
+
+      <section className="wrap project-main">
+        {figure(0, "(max-width: 899px) 94vw, 870px", true)}
+        <div className="project-facts">
+          <p>{t(project.descIT, project.descEN)}</p>
+          <dl>
+            <div><dt>{t("Ambiente", "Space")}</dt><dd>{category.type}</dd></div>
+            {category.year && <div><dt>{t("Anno", "Year")}</dt><dd>{category.year}</dd></div>}
+            <div><dt>{t("Luogo", "Location")}</dt><dd>{info.city} (Cuneo)</dd></div>
+            <div><dt>{t("Servizio", "Service")}</dt><dd><Link className="link" href={info.service.href}>{t(info.service.it, info.service.en)}</Link></dd></div>
+          </dl>
+          <QuoteLink placement="project" />
+        </div>
+      </section>
+
+      <section className={`section wrap project-story${details.length === 1 ? " project-story-side" : ""}`}>
+        {details.length > 0 && (
+          <div className="project-details">
+            {details.map((_, i) => figure(i + 1, details.length === 1 ? "(max-width: 899px) 94vw, 560px" : "(max-width: 699px) 94vw, 840px"))}
+          </div>
+        )}
+        <div className="project-text">
+          {info.sections.map((s) => <div key={s.title.it}><h2>{t(s.title.it, s.title.en)}</h2><p>{t(s.text.it, s.text.en)}</p></div>)}
+          <div>
+            <h2>{t("Hai un progetto simile?", "Planning something similar?")}</h2>
+            <p>{t("Inviaci misure e foto dello spazio: ti rispondiamo entro 24 ore con una valutazione e un preventivo gratuito.", "Send us measurements and photos of the space: we reply within 24 hours with an assessment and a free quote.")}{" "}
+              {t("Per capire cosa è possibile, leggi anche ", "To see what is possible, read also about ")}
+              {info.alsoServices.map((href, i) => <span key={href}>{i > 0 && t(" e ", " and ")}<Link className="link" href={href}>{t(serviceNames[href].it, serviceNames[href].en)}</Link></span>)}.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <nav className="section band" aria-label={t("Altri lavori", "More work")}>
+        <div className="wrap">
+          <h2>{t("Altri lavori", "More work")}</h2>
+          <ul className="more-work">
+            {others.map(({ project: p, info: i }) => (
+              <li key={p.slug}><Link href={`/lavori/${p.slug}`}><PhotoView photo={i.photos[0]} decorative sizes="(max-width: 699px) 36vw, 420px" /><span>{t(i.seoTitleIT, i.seoTitleEN)}</span></Link></li>
+            ))}
+          </ul>
+        </div>
+      </nav>
       <Contact />
     </main>
     <Footer />
+    {lightbox}
   </>;
 }

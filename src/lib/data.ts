@@ -9,24 +9,22 @@ export interface Project {
   titleEN: string;
   descIT: string;
   descEN: string;
-  coverImage: string;
-  media: Array<{ type: "img" | "video"; src: string; alt?: string }>;
 }
 
 export interface Service {
-  icon: string;
   titleIT: string;
   titleEN: string;
   descIT: string;
   descEN: string;
   items: Array<{ it: string; en: string }>;
-  image: string;
-  imageAlt: string;
-  galleryProjectIds: number[];
 }
 
 export const PHONE = "+39 388 999 5326";
 export const WHATSAPP_URL = "https://wa.me/393889995326";
+
+/** WhatsApp chat with a first line already written: the visitor can change it before sending. */
+export const whatsappLink = (lang: Lang) =>
+  `${WHATSAPP_URL}?text=${encodeURIComponent(lang === "it" ? "Buongiorno, vorrei un preventivo per un lavoro in cartongesso." : "Hello, I would like a quote for a drywall project.")}`;
 
 export const projects: Project[] = [
   {
@@ -38,18 +36,6 @@ export const projects: Project[] = [
     titleEN: "LED Drop Ceilings",
     descIT: "Una raccolta di lavorazioni in cartongesso con profili LED integrati: luce indiretta perimetrale, cornici e linee incassate. Le immagini mostrano soluzioni diverse.",
     descEN: "A collection of drywall ceilings with integrated LED profiles: indirect perimeter lighting, frames and recessed lines. The images show different solutions.",
-    coverImage: "/uploads/controfisicover.png",
-    media: [
-      { type: "img", src: "/uploads/controfisicover.png", alt: "Controsoffitto LED cover" },
-      { type: "img", src: "/uploads/controfisi1.png",     alt: "Controsoffitto LED 1" },
-      { type: "img", src: "/uploads/controfisi2.png",     alt: "Controsoffitto LED 2" },
-      { type: "img", src: "/uploads/controfisi3.png",     alt: "Controsoffitto LED 3" },
-      { type: "img", src: "/uploads/controfisi4.png",     alt: "Controsoffitto LED 4" },
-      { type: "img", src: "/uploads/controfisi5.png",     alt: "Controsoffitto LED 5" },
-      { type: "img", src: "/uploads/controfisi6.png",     alt: "Controsoffitto LED 6" },
-      { type: "img", src: "/uploads/controfisi7.png",     alt: "Controsoffitto LED 7" },
-      { type: "img", src: "/uploads/controfisi8.png",     alt: "Controsoffitto LED 8" },
-    ],
   },
   {
     id: 2,
@@ -60,16 +46,6 @@ export const projects: Project[] = [
     titleEN: "Feature Walls & LED",
     descIT: "Una raccolta di pareti TV e pareti attrezzate in cartongesso con pannelli decorativi e illuminazione LED integrata. Le immagini mostrano soluzioni diverse.",
     descEN: "A collection of drywall TV and feature walls with decorative panels and integrated LED lighting. The images show different solutions.",
-    coverImage: "/uploads/fotocover_image.png",
-    media: [
-      { type: "img", src: "/uploads/fotocover_image.png", alt: "Parete attrezzata cover" },
-      { type: "img", src: "/uploads/paretti1.png",        alt: "Parete attrezzata 1" },
-      { type: "img", src: "/uploads/parete2.png",         alt: "Parete attrezzata 2" },
-      { type: "img", src: "/uploads/parete3.png",         alt: "Parete attrezzata 3" },
-      { type: "img", src: "/uploads/parete4.png",         alt: "Parete attrezzata 4" },
-      { type: "img", src: "/uploads/pareti5.png",         alt: "Parete attrezzata 5" },
-      { type: "img", src: "/uploads/pareti6.png",         alt: "Parete attrezzata 6" },
-    ],
   },
   {
     id: 3,
@@ -80,10 +56,6 @@ export const projects: Project[] = [
     titleEN: "Living Room — Streak LED",
     descIT: "Controsoffitto a doppio livello con profili LED diagonali che creano linee dinamiche. Luce perimetrale e parete TV attrezzata in cartongesso inclusi nel progetto.",
     descEN: "Double-level drop ceiling with diagonal LED profiles creating dynamic lines. Perimeter light and feature TV wall in drywall included in the project.",
-    coverImage: "/images/proj3-cover.jpg",
-    media: [
-      { type: "img", src: "/images/proj3-cover.jpg", alt: "Soggiorno LED a pennello diagonale" },
-    ],
   },
   {
     id: 4,
@@ -94,10 +66,6 @@ export const projects: Project[] = [
     titleEN: "TV Wall with Indirect LED",
     descIT: "Pannello in cartongesso con incasso per TV e illuminazione LED indiretta perimetrale. L'effetto alone crea una scenografia sofisticata e discreta.",
     descEN: "Drywall panel with TV recess and perimeter indirect LED lighting. The halo effect creates a sophisticated and discreet ambiance.",
-    coverImage: "/images/proj4-cover.jpg",
-    media: [
-      { type: "img", src: "/images/proj4-cover.jpg", alt: "Parete TV con LED indiretto" },
-    ],
   },
   {
     id: 5,
@@ -108,11 +76,6 @@ export const projects: Project[] = [
     titleEN: "Geometric LED Frames",
     descIT: "Composizione geometrica con cornici LED di grande formato sovrapposte e inclinate. Progetto per spazio commerciale di alto livello.",
     descEN: "Geometric composition with overlapping and angled large-format LED frames. Project for a high-end commercial space.",
-    coverImage: "/images/proj5-cover.jpg",
-    media: [
-      { type: "img", src: "/images/proj5-cover.jpg", alt: "Frame LED geometrici showroom" },
-      { type: "img", src: "/images/proj6-wip.jpg",   alt: "Cornici LED geometriche sovrapposte nel soffitto di un negozio" },
-    ],
   },
   {
     id: 6,
@@ -121,19 +84,13 @@ export const projects: Project[] = [
     catEN: "Kitchen — 2025",
     titleIT: "Cucina — Soffitto a Cassettoni LED",
     titleEN: "Kitchen — LED Coffered Ceiling",
-    descIT: "Soffitto strutturato a cassettoni con profili LED integrati lungo i bordi degli incassi. La prima foto mostra la struttura durante la posa, la seconda il risultato finale con LED accesi.",
-    descEN: "Structured coffered ceiling with LED profiles integrated along the recess edges. The first photo shows the structure during installation, the second the final result with LEDs on.",
-    coverImage: "/images/proj6-cover.jpg",
-    media: [
-      { type: "img", src: "/images/proj5-b.jpg",     alt: "Struttura del soffitto a livelli in cartongesso in cucina, durante la posa" },
-      { type: "img", src: "/images/proj6-cover.jpg", alt: "Cucina con soffitto LED finito" },
-    ],
+    descIT: "Soffitto strutturato a cassettoni con profili LED integrati lungo i bordi degli incassi. Le foto mostrano la struttura durante la posa e il soffitto con i LED accesi.",
+    descEN: "Structured coffered ceiling with LED profiles integrated along the recess edges. The photos show the structure during installation and the ceiling with the LEDs on.",
   },
 ];
 
 export const services: Service[] = [
   {
-    icon: "✦",
     titleIT: "Controsoffitti LED",
     titleEN: "LED Drop Ceilings",
     descIT: "Soffitti in cartongesso a uno o più livelli con strip LED integrate. Luce indiretta, cornici luminose, profili lineari incassati.",
@@ -144,12 +101,8 @@ export const services: Service[] = [
       { it: "Soffitti multi-livello",        en: "Multi-level ceilings" },
       { it: "RGB / CCT / Dimmer",            en: "RGB / CCT / Dimmer" },
     ],
-    image:    "/uploads/controfisicover.png",
-    imageAlt: "Controsoffitto LED a Busca, Cuneo — M.B Cartongesso",
-    galleryProjectIds: [1],
   },
   {
-    icon: "▣",
     titleIT: "Pareti Attrezzate",
     titleEN: "Feature Walls",
     descIT: "Pareti TV, librerie in cartongesso, pannelli rivestimento con illuminazione LED integrata. Materiali pregiati, finiture impeccabili.",
@@ -159,12 +112,8 @@ export const services: Service[] = [
       { it: "Pannelli in legno + LED",          en: "Wood panels + LED" },
       { it: "Nicchie e mensole",                en: "Niches and shelves" },
     ],
-    image:    "/uploads/fotocover_image.png",
-    imageAlt: "Parete attrezzata in cartongesso con LED — Busca, Piemonte",
-    galleryProjectIds: [2],
   },
   {
-    icon: "◈",
     titleIT: "Frame LED Geometrici",
     titleEN: "Geometric LED Frames",
     descIT: "Cornici e forme geometriche a LED fissate a soffitto o a parete. Design su misura per showroom, uffici e spazi residenziali di lusso.",
@@ -174,12 +123,8 @@ export const services: Service[] = [
       { it: "Cornici sovrapposte",           en: "Overlapping frames" },
       { it: "Grande formato",                en: "Large format" },
     ],
-    image:    "/images/service-frame.jpg",
-    imageAlt: "Frame LED geometrici showroom",
-    galleryProjectIds: [5],
   },
   {
-    icon: "⬡",
     titleIT: "Cartongesso Residenziale",
     titleEN: "Residential Drywall",
     descIT: "Partizioni interne, contropareti, coibentazione acustica e termica. Rifinitura e stucco a regola d'arte.",
@@ -189,12 +134,8 @@ export const services: Service[] = [
       { it: "Isolamento acustico",   en: "Sound insulation" },
       { it: "Stucco e verniciatura", en: "Plaster & painting" },
     ],
-    image:    "/images/service-residenziale.jpg",
-    imageAlt: "Lavori in cartongesso residenziale a Cuneo, Piemonte",
-    galleryProjectIds: [],
   },
   {
-    icon: "◐",
     titleIT: "Illuminazione Lineare",
     titleEN: "Linear Lighting",
     descIT: "Installazione di profili LED a incasso su soffitti piatti, inclinati o strutturati. Linee pulite, effetto premium.",
@@ -204,9 +145,6 @@ export const services: Service[] = [
       { it: "Soffitti inclinati",           en: "Sloped ceilings" },
       { it: "Linee diagonali e incrociate", en: "Diagonal & crossed lines" },
     ],
-    image:    "/images/service-lineare.jpg",
-    imageAlt: "Profili LED lineari incassati nel soffitto — Busca, Cuneo",
-    galleryProjectIds: [],
   },
 ];
 

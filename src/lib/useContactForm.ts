@@ -9,12 +9,12 @@ export function useContactForm() {
   const [{ succeeded, errors }] = form;
 
   useEffect(() => {
-    if (succeeded) trackLead("form_sent");
+    if (succeeded) trackLead("form_sent", "contact");
   }, [succeeded]);
 
   useEffect(() => {
     // Only real delivery failures: a mistyped field is not one.
-    if (errors?.getFormErrors().length) trackLead("form_failed");
+    if (errors?.getFormErrors().length) trackLead("form_failed", "contact");
   }, [errors]);
 
   return form;

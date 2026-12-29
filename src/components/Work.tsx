@@ -1,34 +1,78 @@
 "use client";
-import Image from "next/image";
-import { useState } from "react";
-import { useLang } from "@/lib/LangContext";
-import { projects, Project } from "@/lib/data";
-import ProjectModal from "./ProjectModal";
 import Link from "next/link";
-import { hasProjectPage } from "@/lib/projectPages";
+import { useLang } from "@/lib/LangContext";
+import { projects } from "@/lib/data";
+import { findProjectPage, projectPageList, splitCategory, type ProjectEntry } from "@/lib/projectPages";
+import { ceilingCollection, wallCollection, photos, type Photo } from "@/lib/photos";
+import PhotoView from "./PhotoView";
+import { useLightbox } from "./Lightbox";
+
+function WorkCard({ entry: { project, info }, sizes, className }: { entry: ProjectEntry; sizes: string; className: string }) {
+  const { t } = useLang();
+  return (
+    <article className={`work-card ${className}`}>
+      <Link href={`/lavori/${project.slug}`}>
+        <PhotoView photo={info.photos[0]} sizes={sizes} />
+        <h3>{t(info.seoTitleIT, info.seoTitleEN)}</h3>
+      </Link>
+      <p>{t(info.summary.it, info.summary.en)}</p>
+    </article>
+  );
+}
+
+function Collection({ id, list, cover, href }: { id: number; list: Photo[]; cover: Photo; href: string }) {
+  const { t } = useLang();
+  const project = projects.find((p) => p.id === id)!;
+  const title = t(project.titleIT, project.titleEN);
+  const { openAt, lightbox } = useLightbox(list, title);
+  return (
+    <article className="collection">
+      <a href={href} onClick={openAt(0)} aria-haspopup="dialog">
+        <PhotoView photo={cover} decorative sizes="(max-width: 699px) 42vw, 420px" />
+        <span className="collection-text">
+          <strong>{title}</strong>
+          <span className="link">{t("Apri la galleria", "Open gallery")} <span className="muted">({list.length} {t("foto", "photos")})</span></span>
+        </span>
+      </a>
+      {lightbox}
+    </article>
+  );
+}
 
 export default function Work() {
   const { t } = useLang();
-  const [selected, setSelected] = useState<Project | null>(null);
+  const show = (slug: string) => findProjectPage(slug)!;
   return (
-    <section id="work" className="section work-section">
-      <div className="section-heading">
-        <div><p className="eyebrow">01 / {t("Lavori e dettagli", "Work and details")}</p><h2>{t("La luce, fatta", "Light, made")} <em>{t("materia.", "tangible.")}</em></h2></div>
+    <section id="work" className="section wrap">
+      <div className="section-head">
+        <h2>{t("Lavori realizzati", "Completed work")}</h2>
         <p>{t("Una selezione dei nostri lavori. Apri le raccolte per osservare soluzioni, dettagli e fasi di posa.", "A selection of our work. Open each collection to explore solutions, details and installation stages.")}</p>
       </div>
-      <div className="work-grid">
-        {projects.map((project, index) => (
-          <article className={`work-card ${index < 2 ? "work-card-featured" : ""}`} key={project.id}>
-            <details><summary className="work-open" onClick={event => {event.preventDefault(); setSelected(project);}} aria-label={`${t("Apri raccolta", "Open collection")}: ${t(project.titleIT, project.titleEN)}`}>
-              <span className="work-image"><Image src={project.coverImage} alt={t(project.titleIT, project.titleEN)} fill sizes="(max-width: 600px) 100vw, 50vw" /><span className="album-count">{project.media.length} {project.media.length === 1 ? t("foto", "photo") : t("foto", "photos")} <span aria-hidden="true">↗</span></span></span>
-              <span className="work-caption"><span><span className="eyebrow">{String(index + 1).padStart(2, "0")} / {index < 2 ? t("Raccolta lavori", "Work collection") : t("Dettagli del lavoro", "Work details")}</span><span className="work-title">{t(project.titleIT, project.titleEN)}</span></span><span aria-hidden="true">↗</span></span>
-            </summary><ul className="album-fallback">{project.media.map((media,index) => <li key={media.src}><a href={media.src}>{media.alt || `${t("Foto", "Photo")} ${index+1}`} ↗</a></li>)}</ul></details>
-            {hasProjectPage(project.id) && <Link className="text-link" href={`/lavori/${project.slug}`} style={{ marginTop: ".6rem", fontSize: ".85rem" }}>{t("Scheda del lavoro", "Project details")} →</Link>}
-          </article>
-        ))}
+
+      <WorkCard entry={show("soggiorno-led-pennello")} className="work-lead" sizes="(max-width: 1399px) 94vw, 1320px" />
+      <div className="work-pair">
+        <WorkCard entry={show("frame-led-geometrici")} className="work-a" sizes="(max-width: 699px) 92vw, 620px" />
+        <WorkCard entry={show("parete-tv-led-indiretto")} className="work-b" sizes="(max-width: 699px) 92vw, 700px" />
       </div>
-      <p style={{ marginTop: "2rem" }}><Link className="text-link" href="/lavori">{t("Tutti i lavori realizzati", "All completed projects")} →</Link></p>
-      {selected && <ProjectModal key={selected.id} project={selected} onClose={() => setSelected(null)} />}
+
+      <div className="work-more">
+        <div className="work-index">
+          <h3>{t("Le schede dei lavori", "Project pages")}</h3>
+          <ul>
+            {projectPageList().map(({ project, info }) => (
+              <li key={project.slug}>
+                <Link href={`/lavori/${project.slug}`}>{t(project.titleIT, project.titleEN)}</Link>
+                <span className="muted">{info.city}, {splitCategory(project.catIT).year}</span>
+              </li>
+            ))}
+          </ul>
+          <Link className="button button-secondary" href="/lavori">{t("Tutti i lavori", "All projects")}</Link>
+        </div>
+        <div className="work-collections">
+          <Collection id={1} list={ceilingCollection} cover={photos.ceilingStairs} href="/controsoffitti-led#gallery" />
+          <Collection id={2} list={wallCollection} cover={photos.wallSlats} href="/pareti-attrezzate#gallery" />
+        </div>
+      </div>
     </section>
   );
 }

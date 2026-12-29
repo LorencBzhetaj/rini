@@ -1,5 +1,6 @@
 "use client";
 import ServicePage from "@/components/ServicePage";
+import { photos } from "@/lib/photos";
 
 export default function Page() {
   return (
@@ -16,20 +17,14 @@ export default function Page() {
       descriptionEN="Residential plasterboard is the most versatile and efficient solution for those who want to renovate or reorganise interior spaces. We install dividing walls, counter-walls and acoustic and thermal insulation systems using certified high-quality boards. Stucco finishing and painting are carried out with artisanal care."
       benefitsIT={["Pareti divisorie in cartongesso per ridisegnare gli spazi","Contropareti con isolamento acustico e termico certificato","Lastre antiumidità per bagni, cucine e spazi tecnici","Rifinitura a stucco e verniciatura professionale inclusa","Interventi rapidi con minima polvere e disturbo","Soluzioni conformi alle normative vigenti"]}
       benefitsEN={["Dividing walls in plasterboard to redesign spaces","Counter-walls with certified acoustic and thermal insulation","Moisture-resistant boards for bathrooms, kitchens and utility areas","Professional stucco finishing and painting included","Fast work with minimal dust and disruption","Solutions compliant with current regulations"]}
-      heroImage="/uploads/fotocover_image.png"
-      heroImageAlt="Lavori in cartongesso residenziale a Busca, Cuneo — M.B Cartongesso"
-      galleryImages={[
-        { src: "/uploads/controfisi7.png", alt: "Soggiorno in fase di finitura: controsoffitto con LED perimetrale e pannello TV in cartongesso" },
-        { src: "/images/proj2-cover.jpg", alt: "Ingresso con controsoffitto in cartongesso, linee LED e pannello TV" },
-        { src: "/images/proj5-b.jpg", alt: "Struttura in cartongesso di un controsoffitto a livelli durante la posa" },
-      ]}
+      photo={photos.wallEntrance}
+      gallery={[photos.ceilingPanel, photos.kitchenWip, photos.ceilingStairs]}
       serviceName="Cartongesso Residenziale"
-      serviceDescription="Lavori in cartongesso residenziale a Busca e Cuneo"
       relatedServices={[
-        { href: "/controsoffitti-led", labelIT: "Controsoffitti LED", labelEN: "LED Ceilings", icon: "✦" },
-        { href: "/pareti-attrezzate", labelIT: "Pareti Attrezzate", labelEN: "Feature Walls", icon: "▣" },
-        { href: "/illuminazione-lineare", labelIT: "Illuminazione Lineare", labelEN: "Linear Lighting", icon: "◐" },
-        { href: "/frame-led-geometrici", labelIT: "Frame LED Geometrici", labelEN: "Geometric LED Frames", icon: "◈" },
+        { href: "/controsoffitti-led", labelIT: "Controsoffitti LED", labelEN: "LED Ceilings" },
+        { href: "/pareti-attrezzate", labelIT: "Pareti Attrezzate", labelEN: "Feature Walls" },
+        { href: "/illuminazione-lineare", labelIT: "Illuminazione Lineare", labelEN: "Linear Lighting" },
+        { href: "/frame-led-geometrici", labelIT: "Frame LED Geometrici", labelEN: "Geometric LED Frames" },
       ]}
     />
   );

@@ -60,7 +60,7 @@ export default function Reviews() {
             >
               <Stars count={r.rating} />
               <p style={{ fontSize: "0.88rem", color: "var(--muted)", lineHeight: 1.8, fontWeight: 300, marginBottom: "1.5rem", fontStyle: "italic" }}>
-                "{t(r.it, r.en)}"
+                &quot;{t(r.it, r.en)}&quot;
               </p>
               <div style={{ display: "flex", alignItems: "center", gap: "0.75rem" }}>
                 <div style={{

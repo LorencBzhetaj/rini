@@ -1,0 +1,937 @@
+{
+ "pages": {
+  "/": {
+   "status": 200,
+   "title": "M.B Cartongesso – Cartongessista a Busca e Cuneo",
+   "description": "Cartongessista a Busca e Cuneo: controsoffitti, pareti divisorie e pareti attrezzate in cartongesso, anche con LED. Preventivo gratuito.",
+   "canonical": "https://www.mbcartongesso.com",
+   "robots": "index, follow",
+   "xRobotsTag": null,
+   "gaTag": true,
+   "jsonLd": [
+    "{\"@context\":\"https://schema.org\",\"@type\":\"HomeAndConstructionBusiness\",\"@id\":\"https://www.mbcartongesso.com/#business\",\"name\":\"M.B Cartongesso\",\"alternateName\":\"Mr. Cartongesso\",\"description\":\"Specialisti in controsoffitti in cartongesso con sistemi LED integrati a Busca e Cuneo. Pareti attrezzate, illuminazione lineare e lavori residenziali e commerciali in Piemonte.\",\"url\":\"https://www.mbcartongesso.com\",\"logo\":\"https://www.mbcartongesso.com/images/logo-transparent.png\",\"image\":\"https://www.mbcartongesso.com/images/og-image.jpg\",\"telephone\":\"+393889995326\",\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"Busca\",\"addressRegion\":\"Piemonte\",\"postalCode\":\"12022\",\"addressCountry\":\"IT\"},\"areaServed\":[{\"@type\":\"City\",\"name\":\"Busca\"},{\"@type\":\"City\",\"name\":\"Cuneo\"},{\"@type\":\"State\",\"name\":\"Piemonte\"}],\"hasOfferCatalog\":{\"@type\":\"OfferCatalog\",\"name\":\"Servizi Cartongesso\",\"itemListElement\":[{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Controsoffitti LED\",\"description\":\"Soffitti in cartongesso a uno o più livelli con strip LED integrate. Luce indiretta, cornici luminose, profili lineari incassati a Busca e Cuneo.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Pareti Attrezzate in Cartongesso\",\"description\":\"Pareti TV, librerie e pannelli rivestimento con illuminazione LED integrata in Piemonte.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Cartongesso Residenziale\",\"description\":\"Partizioni interne, contropareti, coibentazione acustica e termica a Busca, Cuneo e provincia.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Illuminazione Lineare LED\",\"description\":\"Installazione di profili LED a incasso su soffitti piatti, inclinati o strutturati in Piemonte.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Frame LED Geometrici\",\"description\":\"Cornici e forme geometriche a LED per showroom, uffici e spazi residenziali di lusso.\"}}]},\"hasMap\":\"https://maps.google.com/?cid=17002881980493371117\",\"sameAs\":[\"https://www.instagram.com/rino_rinoo\",\"https://maps.google.com/?cid=17002881980493371117\"]}"
+   ],
+   "h1": [
+    "Cartongessistaa Busca e Cuneo."
+   ],
+   "ids": [
+    "contact",
+    "home",
+    "main-content",
+    "services",
+    "why",
+    "work"
+   ],
+   "links": [
+    "#main-content",
+    "#work",
+    "/#contact",
+    "/#home",
+    "/#services",
+    "/#why",
+    "/#work",
+    "/cartongesso-residenziale",
+    "/controsoffitti-led",
+    "/frame-led-geometrici",
+    "/illuminazione-lineare",
+    "/images/proj3-cover.jpg",
+    "/images/proj4-cover.jpg",
+    "/images/proj5-b.jpg",
+    "/images/proj5-cover.jpg",
+    "/images/proj6-cover.jpg",
+    "/images/proj6-wip.jpg",
+    "/lavori",
+    "/lavori/cucina-soffitto-cassettoni",
+    "/lavori/frame-led-geometrici",
+    "/lavori/parete-tv-led-indiretto",
+    "/lavori/soggiorno-led-pennello",
+    "/pareti-attrezzate",
+    "/uploads/controfisi1.png",
+    "/uploads/controfisi2.png",
+    "/uploads/controfisi3.png",
+    "/uploads/controfisi4.png",
+    "/uploads/controfisi5.png",
+    "/uploads/controfisi6.png",
+    "/uploads/controfisi7.png",
+    "/uploads/controfisi8.png",
+    "/uploads/controfisicover.png",
+    "/uploads/fotocover_image.png",
+    "/uploads/parete2.png",
+    "/uploads/parete3.png",
+    "/uploads/parete4.png",
+    "/uploads/pareti5.png",
+    "/uploads/pareti6.png",
+    "/uploads/paretti1.png",
+    "https://wa.me/393889995326",
+    "https://www.google.com/maps/place/M.B+Cartongesso/data=!4m2!3m1!1s0x0:0xebf65f137d3296ed",
+    "https://www.instagram.com/rino_rinoo",
+    "tel:+393889995326"
+   ],
+   "form": {
+    "action": "https://formspree.io/f/xrejwpvl",
+    "method": "POST",
+    "fields": [
+     "_subject|hidden|optional",
+     "_language|hidden|optional",
+     "name|text|required",
+     "email|email|required",
+     "phone|tel|optional",
+     "message|textarea|required"
+    ],
+    "subject": "Nuova richiesta preventivo — M.B Cartongesso"
+   },
+   "faq": [],
+   "copy": [
+    "Controsoffitti, pareti e LED su misura.",
+    "01 / Lavori e dettagli",
+    "Una selezione dei nostri lavori. Apri le raccolte per osservare soluzioni, dettagli e fasi di posa.",
+    "Controsoffitto LED cover ↗",
+    "Controsoffitto LED 1 ↗",
+    "Controsoffitto LED 2 ↗",
+    "Controsoffitto LED 3 ↗",
+    "Controsoffitto LED 4 ↗",
+    "Controsoffitto LED 5 ↗",
+    "Controsoffitto LED 6 ↗",
+    "Controsoffitto LED 7 ↗",
+    "Controsoffitto LED 8 ↗",
+    "Parete attrezzata cover ↗",
+    "Parete attrezzata 1 ↗",
+    "Parete attrezzata 2 ↗",
+    "Parete attrezzata 3 ↗",
+    "Parete attrezzata 4 ↗",
+    "Parete attrezzata 5 ↗",
+    "Parete attrezzata 6 ↗",
+    "Soggiorno LED a pennello diagonale ↗",
+    "Parete TV con LED indiretto ↗",
+    "Frame LED geometrici showroom ↗",
+    "Cornici LED geometriche sovrapposte nel soffitto di un negozio ↗",
+    "Struttura del soffitto a livelli in cartongesso in cucina, durante la posa ↗",
+    "Cucina con soffitto LED finito ↗",
+    "Tutti i lavori realizzati →",
+    "02 / Cosa realizziamo",
+    "Dai controsoffitti alle pareti attrezzate: cartongesso e LED per interni a Busca, Cuneo e in Piemonte.",
+    "Soffitti in cartongesso a uno o più livelli con strip LED integrate. Luce indiretta, cornici luminose, profili lineari incassati.",
+    "Luce indiretta perimetrale",
+    "Profili LED lineari a incasso",
+    "Soffitti multi-livello",
+    "RGB / CCT / Dimmer",
+    "Pareti TV, librerie in cartongesso, pannelli rivestimento con illuminazione LED integrata. Materiali pregiati, finiture impeccabili.",
+    "Pareti TV con retroilluminazione",
+    "Pannelli in legno + LED",
+    "Nicchie e mensole",
+    "Cornici e forme geometriche a LED fissate a soffitto o a parete. Design su misura per showroom, uffici e spazi residenziali di lusso.",
+    "Rettangolari, trapezi, liberi",
+    "Cornici sovrapposte",
+    "Partizioni interne, contropareti, coibentazione acustica e termica. Rifinitura e stucco a regola d'arte.",
+    "Pareti divisorie",
+    "Isolamento acustico",
+    "Stucco e verniciatura",
+    "Installazione di profili LED a incasso su soffitti piatti, inclinati o strutturati. Linee pulite, effetto premium.",
+    "Profili flush a incasso",
+    "Soffitti inclinati",
+    "Linee diagonali e incrociate",
+    "03 / M.B Cartongesso",
+    "Da oltre 10 anni realizziamo controsoffitti, pareti e soluzioni LED per abitazioni e spazi commerciali a Busca, Cuneo, Saluzzo, Fossano, Savigliano e in tutta la provincia di Cuneo.",
+    "Progetti Realizzati",
+    "Anni di Esperienza",
+    "Forme e proporzioni pensate per il tuo ambiente, dalle pareti ai soffitti.",
+    "Profili lineari, luce indiretta e cornici luminose si integrano nel cartongesso.",
+    "Un preventivo gratuito e dettagliato per definire insieme il lavoro da realizzare.",
+    "Raccontaci la tua idea. Lavoriamo a Busca, Cuneo e nei comuni limitrofi. Ti risponderemo entro 24 ore con una valutazione e un preventivo gratuito."
+   ],
+   "mainText": "Maestri del Gesso & LED Cartongessista a Busca e Cuneo. Controsoffitti, pareti e LED su misura. 💬 Richiedi Preventivo Vedi Progetti → Scorri 01 / Lavori e dettagli La luce, fatta materia. Una selezione dei nostri lavori. Apri le raccolte per osservare soluzioni, dettagli e fasi di posa. 9 foto ↗ 01 / Raccolta lavori Controsoffitti LED ↗ Controsoffitto LED cover ↗ Controsoffitto LED 1 ↗ Controsoffitto LED 2 ↗ Controsoffitto LED 3 ↗ Controsoffitto LED 4 ↗ Controsoffitto LED 5 ↗ Controsoffitto LED 6 ↗ Controsoffitto LED 7 ↗ Controsoffitto LED 8 ↗ 7 foto ↗ 02 / Raccolta lavori Pareti Attrezzate & LED ↗ Parete attrezzata cover ↗ Parete attrezzata 1 ↗ Parete attrezzata 2 ↗ Parete attrezzata 3 ↗ Parete attrezzata 4 ↗ Parete attrezzata 5 ↗ Parete attrezzata 6 ↗ 1 foto ↗ 03 / Dettagli del lavoro Soggiorno LED a Pennello ↗ Soggiorno LED a pennello diagonale ↗ Scheda del lavoro → 1 foto ↗ 04 / Dettagli del lavoro Parete TV con LED Indiretto ↗ Parete TV con LED indiretto ↗ Scheda del lavoro → 2 foto ↗ 05 / Dettagli del lavoro Frame LED Geometrici ↗ Frame LED geometrici showroom ↗ Cornici LED geometriche sovrapposte nel soffitto di un negozio ↗ Scheda del lavoro → 2 foto ↗ 06 / Dettagli del lavoro Cucina — Soffitto a Cassettoni LED ↗ Struttura del soffitto a livelli in cartongesso in cucina, durante la posa ↗ Cucina con soffitto LED finito ↗ Scheda del lavoro → Tutti i lavori realizzati → 02 / Cosa realizziamo Soluzioni per i tuoi spazi. Dai controsoffitti alle pareti attrezzate: cartongesso e LED per interni a Busca, Cuneo e in Piemonte. 01 Controsoffitti LED ↗ Soffitti in cartongesso a uno o più livelli con strip LED integrate. Luce indiretta, cornici luminose, profili lineari incassati. Luce indiretta perimetrale Profili LED lineari a incasso Soffitti multi-livello RGB / CCT / Dimmer 02 Pareti Attrezzate ↗ Pareti TV, librerie in cartongesso, pannelli rivestimento con illuminazione LED integrata. Materiali pregiati, finiture impeccabili. Pareti TV con retroilluminazione Pannelli in legno + LED Nicchie e mensole 03 Frame LED Geometrici ↗ Cornici e forme geometriche a LED fissate a soffitto o a parete. Design su misura per showroom, uffici e spazi residenziali di lusso. Rettangolari, trapezi, liberi Cornici sovrapposte Grande formato 04 Cartongesso Residenziale ↗ Partizioni interne, contropareti, coibentazione acustica e termica. Rifinitura e stucco a regola d'arte. Pareti divisorie Isolamento acustico Stucco e verniciatura 05 Illuminazione Lineare ↗ Installazione di profili LED a incasso su soffitti piatti, inclinati o strutturati. Linee pulite, effetto premium. Profili flush a incasso Soffitti inclinati Linee diagonali e incrociate Cartongesso su misura → Montaggio cartongesso → Lavori realizzati a Busca → 03 / M.B Cartongesso Il dettaglio fa la differenza. Da oltre 10 anni realizziamo controsoffitti, pareti e soluzioni LED per abitazioni e spazi commerciali a Busca, Cuneo, Saluzzo, Fossano, Savigliano e in tutta la provincia di Cuneo. 200+ Progetti Realizzati 10+ Anni di Esperienza 01 Design su misura Forme e proporzioni pensate per il tuo ambiente, dalle pareti ai soffitti. 02 Luce integrata Profili lineari, luce indiretta e cornici luminose si integrano nel cartongesso. 03 Un confronto diretto Un preventivo gratuito e dettagliato per definire insieme il lavoro da realizzare. Iniziamo a Collaborare Parliamo deltuo progetto. Raccontaci la tua idea. Lavoriamo a Busca, Cuneo e nei comuni limitrofi. Ti risponderemo entro 24 ore con una valutazione e un preventivo gratuito. Telefono +39 388 999 5326 Zona operativa · Google Maps Busca, Cuneo e dintorni Risposta in Meno di 24 ore Instagram @rino_rinoo Scrivici su WhatsApp→ Nome Completo Email Telefono Descrivi il Progetto Invia Richiesta → I tuoi dati sono al sicuro con noi."
+  },
+  "/lavori": {
+   "status": 200,
+   "title": "Lavori in cartongesso e LED a Busca e Cuneo | M.B Cartongesso",
+   "description": "Alcuni lavori di M.B Cartongesso: controsoffitti, pareti TV, frame LED e illuminazione lineare in cartongesso. Oltre 10 anni e 200+ progetti a Busca e Cuneo.",
+   "canonical": "https://www.mbcartongesso.com/lavori",
+   "robots": "index, follow",
+   "xRobotsTag": null,
+   "gaTag": true,
+   "jsonLd": [
+    "{\"@context\":\"https://schema.org\",\"@type\":\"HomeAndConstructionBusiness\",\"@id\":\"https://www.mbcartongesso.com/#business\",\"name\":\"M.B Cartongesso\",\"alternateName\":\"Mr. Cartongesso\",\"description\":\"Specialisti in controsoffitti in cartongesso con sistemi LED integrati a Busca e Cuneo. Pareti attrezzate, illuminazione lineare e lavori residenziali e commerciali in Piemonte.\",\"url\":\"https://www.mbcartongesso.com\",\"logo\":\"https://www.mbcartongesso.com/images/logo-transparent.png\",\"image\":\"https://www.mbcartongesso.com/images/og-image.jpg\",\"telephone\":\"+393889995326\",\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"Busca\",\"addressRegion\":\"Piemonte\",\"postalCode\":\"12022\",\"addressCountry\":\"IT\"},\"areaServed\":[{\"@type\":\"City\",\"name\":\"Busca\"},{\"@type\":\"City\",\"name\":\"Cuneo\"},{\"@type\":\"State\",\"name\":\"Piemonte\"}],\"hasOfferCatalog\":{\"@type\":\"OfferCatalog\",\"name\":\"Servizi Cartongesso\",\"itemListElement\":[{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Controsoffitti LED\",\"description\":\"Soffitti in cartongesso a uno o più livelli con strip LED integrate. Luce indiretta, cornici luminose, profili lineari incassati a Busca e Cuneo.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Pareti Attrezzate in Cartongesso\",\"description\":\"Pareti TV, librerie e pannelli rivestimento con illuminazione LED integrata in Piemonte.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Cartongesso Residenziale\",\"description\":\"Partizioni interne, contropareti, coibentazione acustica e termica a Busca, Cuneo e provincia.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Illuminazione Lineare LED\",\"description\":\"Installazione di profili LED a incasso su soffitti piatti, inclinati o strutturati in Piemonte.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Frame LED Geometrici\",\"description\":\"Cornici e forme geometriche a LED per showroom, uffici e spazi residenziali di lusso.\"}}]},\"hasMap\":\"https://maps.google.com/?cid=17002881980493371117\",\"sameAs\":[\"https://www.instagram.com/rino_rinoo\",\"https://maps.google.com/?cid=17002881980493371117\"]}"
+   ],
+   "h1": [
+    "Lavori realizzati in cartongesso"
+   ],
+   "ids": [
+    "contact",
+    "main-content"
+   ],
+   "links": [
+    "#main-content",
+    "/#contact",
+    "/#home",
+    "/#services",
+    "/#why",
+    "/#work",
+    "/cartongesso-residenziale",
+    "/controsoffitti-led",
+    "/frame-led-geometrici",
+    "/illuminazione-lineare",
+    "/lavori",
+    "/lavori/cucina-soffitto-cassettoni",
+    "/lavori/frame-led-geometrici",
+    "/lavori/parete-tv-led-indiretto",
+    "/lavori/soggiorno-led-pennello",
+    "/pareti-attrezzate",
+    "https://wa.me/393889995326",
+    "https://www.google.com/maps/place/M.B+Cartongesso/data=!4m2!3m1!1s0x0:0xebf65f137d3296ed",
+    "https://www.instagram.com/rino_rinoo",
+    "tel:+393889995326"
+   ],
+   "form": {
+    "action": "https://formspree.io/f/xrejwpvl",
+    "method": "POST",
+    "fields": [
+     "_subject|hidden|optional",
+     "_language|hidden|optional",
+     "name|text|required",
+     "email|email|required",
+     "phone|tel|optional",
+     "message|textarea|required"
+    ],
+    "subject": "Nuova richiesta preventivo — M.B Cartongesso"
+   },
+   "faq": [],
+   "copy": [
+    "M.B Cartongesso · Busca e Cuneo",
+    "Da oltre 10 anni e con più di 200 progetti realizzati: ecco alcuni lavori in cartongesso e LED realizzati a Busca, con foto e dettagli.",
+    "Busca · Residenziale — 2025",
+    "Busca · Soggiorno — 2025",
+    "Busca · Showroom — 2025",
+    "Busca · Cucina — 2025",
+    "Scopri tutti i servizi in cartongesso →",
+    "Raccontaci la tua idea. Lavoriamo a Busca, Cuneo e nei comuni limitrofi. Ti risponderemo entro 24 ore con una valutazione e un preventivo gratuito."
+   ],
+   "mainText": "M.B Cartongesso · Busca e Cuneo Lavori realizzati in cartongesso Da oltre 10 anni e con più di 200 progetti realizzati: ecco alcuni lavori in cartongesso e LED realizzati a Busca, con foto e dettagli. Busca · Residenziale — 2025 Soggiorno con LED lineari diagonali in cartongesso → Busca · Soggiorno — 2025 Parete TV in cartongesso con LED indiretto → Busca · Showroom — 2025 Frame LED geometrici per showroom → Busca · Cucina — 2025 Cucina con soffitto a cassettoni LED in cartongesso → Scopri tutti i servizi in cartongesso → Iniziamo a Collaborare Parliamo deltuo progetto. Raccontaci la tua idea. Lavoriamo a Busca, Cuneo e nei comuni limitrofi. Ti risponderemo entro 24 ore con una valutazione e un preventivo gratuito. Telefono +39 388 999 5326 Zona operativa · Google Maps Busca, Cuneo e dintorni Risposta in Meno di 24 ore Instagram @rino_rinoo Scrivici su WhatsApp→ Nome Completo Email Telefono Descrivi il Progetto Invia Richiesta → I tuoi dati sono al sicuro con noi."
+  },
+  "/lavori/soggiorno-led-pennello": {
+   "status": 200,
+   "title": "Soggiorno con LED lineari diagonali in cartongesso a Busca | M.B Cartongesso",
+   "description": "Controsoffitto a doppio livello con profili LED diagonali che creano linee dinamiche. Lavoro realizzato a Busca da M.B Cartongesso.",
+   "canonical": "https://www.mbcartongesso.com/lavori/soggiorno-led-pennello",
+   "robots": "index, follow",
+   "xRobotsTag": null,
+   "gaTag": true,
+   "jsonLd": [
+    "{\"@context\":\"https://schema.org\",\"@type\":\"HomeAndConstructionBusiness\",\"@id\":\"https://www.mbcartongesso.com/#business\",\"name\":\"M.B Cartongesso\",\"alternateName\":\"Mr. Cartongesso\",\"description\":\"Specialisti in controsoffitti in cartongesso con sistemi LED integrati a Busca e Cuneo. Pareti attrezzate, illuminazione lineare e lavori residenziali e commerciali in Piemonte.\",\"url\":\"https://www.mbcartongesso.com\",\"logo\":\"https://www.mbcartongesso.com/images/logo-transparent.png\",\"image\":\"https://www.mbcartongesso.com/images/og-image.jpg\",\"telephone\":\"+393889995326\",\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"Busca\",\"addressRegion\":\"Piemonte\",\"postalCode\":\"12022\",\"addressCountry\":\"IT\"},\"areaServed\":[{\"@type\":\"City\",\"name\":\"Busca\"},{\"@type\":\"City\",\"name\":\"Cuneo\"},{\"@type\":\"State\",\"name\":\"Piemonte\"}],\"hasOfferCatalog\":{\"@type\":\"OfferCatalog\",\"name\":\"Servizi Cartongesso\",\"itemListElement\":[{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Controsoffitti LED\",\"description\":\"Soffitti in cartongesso a uno o più livelli con strip LED integrate. Luce indiretta, cornici luminose, profili lineari incassati a Busca e Cuneo.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Pareti Attrezzate in Cartongesso\",\"description\":\"Pareti TV, librerie e pannelli rivestimento con illuminazione LED integrata in Piemonte.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Cartongesso Residenziale\",\"description\":\"Partizioni interne, contropareti, coibentazione acustica e termica a Busca, Cuneo e provincia.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Illuminazione Lineare LED\",\"description\":\"Installazione di profili LED a incasso su soffitti piatti, inclinati o strutturati in Piemonte.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Frame LED Geometrici\",\"description\":\"Cornici e forme geometriche a LED per showroom, uffici e spazi residenziali di lusso.\"}}]},\"hasMap\":\"https://maps.google.com/?cid=17002881980493371117\",\"sameAs\":[\"https://www.instagram.com/rino_rinoo\",\"https://maps.google.com/?cid=17002881980493371117\"]}"
+   ],
+   "h1": [
+    "Soggiorno con LED lineari diagonali in cartongesso a Busca"
+   ],
+   "ids": [
+    "contact",
+    "main-content"
+   ],
+   "links": [
+    "#main-content",
+    "/",
+    "/#contact",
+    "/#home",
+    "/#services",
+    "/#why",
+    "/#work",
+    "/cartongesso-residenziale",
+    "/controsoffitti-led",
+    "/frame-led-geometrici",
+    "/illuminazione-lineare",
+    "/lavori",
+    "/lavori/cucina-soffitto-cassettoni",
+    "/lavori/frame-led-geometrici",
+    "/lavori/parete-tv-led-indiretto",
+    "/pareti-attrezzate",
+    "https://wa.me/393889995326",
+    "https://www.google.com/maps/place/M.B+Cartongesso/data=!4m2!3m1!1s0x0:0xebf65f137d3296ed",
+    "https://www.instagram.com/rino_rinoo",
+    "tel:+393889995326"
+   ],
+   "form": {
+    "action": "https://formspree.io/f/xrejwpvl",
+    "method": "POST",
+    "fields": [
+     "_subject|hidden|optional",
+     "_language|hidden|optional",
+     "name|text|required",
+     "email|email|required",
+     "phone|tel|optional",
+     "message|textarea|required"
+    ],
+    "subject": "Nuova richiesta preventivo — M.B Cartongesso"
+   },
+   "faq": [],
+   "copy": [
+    "Residenziale — 2025 · M.B Cartongesso",
+    "Controsoffitto a doppio livello con profili LED diagonali che creano linee dinamiche. Luce perimetrale e parete TV attrezzata in cartongesso inclusi nel progetto.",
+    "Illuminazione lineare LED a incasso →",
+    "Hai un progetto simile? Inviaci misure e foto dello spazio: ti rispondiamo entro 24 ore con una valutazione e un preventivo gratuito.",
+    "Parete TV in cartongesso con LED indiretto →",
+    "Frame LED geometrici per showroom →",
+    "Cucina con soffitto a cassettoni LED in cartongesso →",
+    "Raccontaci la tua idea. Lavoriamo a Busca, Cuneo e nei comuni limitrofi. Ti risponderemo entro 24 ore con una valutazione e un preventivo gratuito."
+   ],
+   "mainText": "Home › Lavori › Soggiorno LED a Pennello Residenziale — 2025 · M.B Cartongesso Soggiorno con LED lineari diagonali in cartongesso a Busca Controsoffitto a doppio livello con profili LED diagonali che creano linee dinamiche. Luce perimetrale e parete TV attrezzata in cartongesso inclusi nel progetto. Soggiorno LED a pennello diagonale Il lavoro in breve Ambiente Residenziale Anno 2025 Luogo Busca (Cuneo) Servizio Illuminazione lineare LED a incasso → Hai un progetto simile? Inviaci misure e foto dello spazio: ti rispondiamo entro 24 ore con una valutazione e un preventivo gratuito. Altri lavori Parete TV in cartongesso con LED indiretto → Frame LED geometrici per showroom → Cucina con soffitto a cassettoni LED in cartongesso → Iniziamo a Collaborare Parliamo deltuo progetto. Raccontaci la tua idea. Lavoriamo a Busca, Cuneo e nei comuni limitrofi. Ti risponderemo entro 24 ore con una valutazione e un preventivo gratuito. Telefono +39 388 999 5326 Zona operativa · Google Maps Busca, Cuneo e dintorni Risposta in Meno di 24 ore Instagram @rino_rinoo Scrivici su WhatsApp→ Nome Completo Email Telefono Descrivi il Progetto Invia Richiesta → I tuoi dati sono al sicuro con noi."
+  },
+  "/lavori/parete-tv-led-indiretto": {
+   "status": 200,
+   "title": "Parete TV in cartongesso con LED indiretto a Busca | M.B Cartongesso",
+   "description": "Pannello in cartongesso con incasso per TV e illuminazione LED indiretta perimetrale. Lavoro realizzato a Busca da M.B Cartongesso.",
+   "canonical": "https://www.mbcartongesso.com/lavori/parete-tv-led-indiretto",
+   "robots": "index, follow",
+   "xRobotsTag": null,
+   "gaTag": true,
+   "jsonLd": [
+    "{\"@context\":\"https://schema.org\",\"@type\":\"HomeAndConstructionBusiness\",\"@id\":\"https://www.mbcartongesso.com/#business\",\"name\":\"M.B Cartongesso\",\"alternateName\":\"Mr. Cartongesso\",\"description\":\"Specialisti in controsoffitti in cartongesso con sistemi LED integrati a Busca e Cuneo. Pareti attrezzate, illuminazione lineare e lavori residenziali e commerciali in Piemonte.\",\"url\":\"https://www.mbcartongesso.com\",\"logo\":\"https://www.mbcartongesso.com/images/logo-transparent.png\",\"image\":\"https://www.mbcartongesso.com/images/og-image.jpg\",\"telephone\":\"+393889995326\",\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"Busca\",\"addressRegion\":\"Piemonte\",\"postalCode\":\"12022\",\"addressCountry\":\"IT\"},\"areaServed\":[{\"@type\":\"City\",\"name\":\"Busca\"},{\"@type\":\"City\",\"name\":\"Cuneo\"},{\"@type\":\"State\",\"name\":\"Piemonte\"}],\"hasOfferCatalog\":{\"@type\":\"OfferCatalog\",\"name\":\"Servizi Cartongesso\",\"itemListElement\":[{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Controsoffitti LED\",\"description\":\"Soffitti in cartongesso a uno o più livelli con strip LED integrate. Luce indiretta, cornici luminose, profili lineari incassati a Busca e Cuneo.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Pareti Attrezzate in Cartongesso\",\"description\":\"Pareti TV, librerie e pannelli rivestimento con illuminazione LED integrata in Piemonte.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Cartongesso Residenziale\",\"description\":\"Partizioni interne, contropareti, coibentazione acustica e termica a Busca, Cuneo e provincia.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Illuminazione Lineare LED\",\"description\":\"Installazione di profili LED a incasso su soffitti piatti, inclinati o strutturati in Piemonte.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Frame LED Geometrici\",\"description\":\"Cornici e forme geometriche a LED per showroom, uffici e spazi residenziali di lusso.\"}}]},\"hasMap\":\"https://maps.google.com/?cid=17002881980493371117\",\"sameAs\":[\"https://www.instagram.com/rino_rinoo\",\"https://maps.google.com/?cid=17002881980493371117\"]}"
+   ],
+   "h1": [
+    "Parete TV in cartongesso con LED indiretto a Busca"
+   ],
+   "ids": [
+    "contact",
+    "main-content"
+   ],
+   "links": [
+    "#main-content",
+    "/",
+    "/#contact",
+    "/#home",
+    "/#services",
+    "/#why",
+    "/#work",
+    "/cartongesso-residenziale",
+    "/controsoffitti-led",
+    "/frame-led-geometrici",
+    "/illuminazione-lineare",
+    "/lavori",
+    "/lavori/cucina-soffitto-cassettoni",
+    "/lavori/frame-led-geometrici",
+    "/lavori/soggiorno-led-pennello",
+    "/pareti-attrezzate",
+    "https://wa.me/393889995326",
+    "https://www.google.com/maps/place/M.B+Cartongesso/data=!4m2!3m1!1s0x0:0xebf65f137d3296ed",
+    "https://www.instagram.com/rino_rinoo",
+    "tel:+393889995326"
+   ],
+   "form": {
+    "action": "https://formspree.io/f/xrejwpvl",
+    "method": "POST",
+    "fields": [
+     "_subject|hidden|optional",
+     "_language|hidden|optional",
+     "name|text|required",
+     "email|email|required",
+     "phone|tel|optional",
+     "message|textarea|required"
+    ],
+    "subject": "Nuova richiesta preventivo — M.B Cartongesso"
+   },
+   "faq": [],
+   "copy": [
+    "Soggiorno — 2025 · M.B Cartongesso",
+    "Pannello in cartongesso con incasso per TV e illuminazione LED indiretta perimetrale. L'effetto alone crea una scenografia sofisticata e discreta.",
+    "Pareti attrezzate in cartongesso con LED →",
+    "Hai un progetto simile? Inviaci misure e foto dello spazio: ti rispondiamo entro 24 ore con una valutazione e un preventivo gratuito.",
+    "Soggiorno con LED lineari diagonali in cartongesso →",
+    "Frame LED geometrici per showroom →",
+    "Cucina con soffitto a cassettoni LED in cartongesso →",
+    "Raccontaci la tua idea. Lavoriamo a Busca, Cuneo e nei comuni limitrofi. Ti risponderemo entro 24 ore con una valutazione e un preventivo gratuito."
+   ],
+   "mainText": "Home › Lavori › Parete TV con LED Indiretto Soggiorno — 2025 · M.B Cartongesso Parete TV in cartongesso con LED indiretto a Busca Pannello in cartongesso con incasso per TV e illuminazione LED indiretta perimetrale. L'effetto alone crea una scenografia sofisticata e discreta. Parete TV con LED indiretto Il lavoro in breve Ambiente Soggiorno Anno 2025 Luogo Busca (Cuneo) Servizio Pareti attrezzate in cartongesso con LED → Hai un progetto simile? Inviaci misure e foto dello spazio: ti rispondiamo entro 24 ore con una valutazione e un preventivo gratuito. Altri lavori Soggiorno con LED lineari diagonali in cartongesso → Frame LED geometrici per showroom → Cucina con soffitto a cassettoni LED in cartongesso → Iniziamo a Collaborare Parliamo deltuo progetto. Raccontaci la tua idea. Lavoriamo a Busca, Cuneo e nei comuni limitrofi. Ti risponderemo entro 24 ore con una valutazione e un preventivo gratuito. Telefono +39 388 999 5326 Zona operativa · Google Maps Busca, Cuneo e dintorni Risposta in Meno di 24 ore Instagram @rino_rinoo Scrivici su WhatsApp→ Nome Completo Email Telefono Descrivi il Progetto Invia Richiesta → I tuoi dati sono al sicuro con noi."
+  },
+  "/lavori/frame-led-geometrici": {
+   "status": 200,
+   "title": "Frame LED geometrici per showroom a Busca | M.B Cartongesso",
+   "description": "Composizione geometrica con cornici LED di grande formato sovrapposte e inclinate. Lavoro realizzato a Busca da M.B Cartongesso.",
+   "canonical": "https://www.mbcartongesso.com/lavori/frame-led-geometrici",
+   "robots": "index, follow",
+   "xRobotsTag": null,
+   "gaTag": true,
+   "jsonLd": [
+    "{\"@context\":\"https://schema.org\",\"@type\":\"HomeAndConstructionBusiness\",\"@id\":\"https://www.mbcartongesso.com/#business\",\"name\":\"M.B Cartongesso\",\"alternateName\":\"Mr. Cartongesso\",\"description\":\"Specialisti in controsoffitti in cartongesso con sistemi LED integrati a Busca e Cuneo. Pareti attrezzate, illuminazione lineare e lavori residenziali e commerciali in Piemonte.\",\"url\":\"https://www.mbcartongesso.com\",\"logo\":\"https://www.mbcartongesso.com/images/logo-transparent.png\",\"image\":\"https://www.mbcartongesso.com/images/og-image.jpg\",\"telephone\":\"+393889995326\",\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"Busca\",\"addressRegion\":\"Piemonte\",\"postalCode\":\"12022\",\"addressCountry\":\"IT\"},\"areaServed\":[{\"@type\":\"City\",\"name\":\"Busca\"},{\"@type\":\"City\",\"name\":\"Cuneo\"},{\"@type\":\"State\",\"name\":\"Piemonte\"}],\"hasOfferCatalog\":{\"@type\":\"OfferCatalog\",\"name\":\"Servizi Cartongesso\",\"itemListElement\":[{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Controsoffitti LED\",\"description\":\"Soffitti in cartongesso a uno o più livelli con strip LED integrate. Luce indiretta, cornici luminose, profili lineari incassati a Busca e Cuneo.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Pareti Attrezzate in Cartongesso\",\"description\":\"Pareti TV, librerie e pannelli rivestimento con illuminazione LED integrata in Piemonte.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Cartongesso Residenziale\",\"description\":\"Partizioni interne, contropareti, coibentazione acustica e termica a Busca, Cuneo e provincia.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Illuminazione Lineare LED\",\"description\":\"Installazione di profili LED a incasso su soffitti piatti, inclinati o strutturati in Piemonte.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Frame LED Geometrici\",\"description\":\"Cornici e forme geometriche a LED per showroom, uffici e spazi residenziali di lusso.\"}}]},\"hasMap\":\"https://maps.google.com/?cid=17002881980493371117\",\"sameAs\":[\"https://www.instagram.com/rino_rinoo\",\"https://maps.google.com/?cid=17002881980493371117\"]}"
+   ],
+   "h1": [
+    "Frame LED geometrici per showroom a Busca"
+   ],
+   "ids": [
+    "contact",
+    "main-content"
+   ],
+   "links": [
+    "#main-content",
+    "/",
+    "/#contact",
+    "/#home",
+    "/#services",
+    "/#why",
+    "/#work",
+    "/cartongesso-residenziale",
+    "/controsoffitti-led",
+    "/frame-led-geometrici",
+    "/illuminazione-lineare",
+    "/lavori",
+    "/lavori/cucina-soffitto-cassettoni",
+    "/lavori/parete-tv-led-indiretto",
+    "/lavori/soggiorno-led-pennello",
+    "/pareti-attrezzate",
+    "https://wa.me/393889995326",
+    "https://www.google.com/maps/place/M.B+Cartongesso/data=!4m2!3m1!1s0x0:0xebf65f137d3296ed",
+    "https://www.instagram.com/rino_rinoo",
+    "tel:+393889995326"
+   ],
+   "form": {
+    "action": "https://formspree.io/f/xrejwpvl",
+    "method": "POST",
+    "fields": [
+     "_subject|hidden|optional",
+     "_language|hidden|optional",
+     "name|text|required",
+     "email|email|required",
+     "phone|tel|optional",
+     "message|textarea|required"
+    ],
+    "subject": "Nuova richiesta preventivo — M.B Cartongesso"
+   },
+   "faq": [],
+   "copy": [
+    "Showroom — 2025 · M.B Cartongesso",
+    "Composizione geometrica con cornici LED di grande formato sovrapposte e inclinate. Progetto per spazio commerciale di alto livello.",
+    "Frame LED geometrici su misura →",
+    "Hai un progetto simile? Inviaci misure e foto dello spazio: ti rispondiamo entro 24 ore con una valutazione e un preventivo gratuito.",
+    "Soggiorno con LED lineari diagonali in cartongesso →",
+    "Parete TV in cartongesso con LED indiretto →",
+    "Cucina con soffitto a cassettoni LED in cartongesso →",
+    "Raccontaci la tua idea. Lavoriamo a Busca, Cuneo e nei comuni limitrofi. Ti risponderemo entro 24 ore con una valutazione e un preventivo gratuito."
+   ],
+   "mainText": "Home › Lavori › Frame LED Geometrici Showroom — 2025 · M.B Cartongesso Frame LED geometrici per showroom a Busca Composizione geometrica con cornici LED di grande formato sovrapposte e inclinate. Progetto per spazio commerciale di alto livello. Frame LED geometrici showroom Cornici LED geometriche sovrapposte nel soffitto di un negozio Il lavoro in breve Ambiente Showroom Anno 2025 Luogo Busca (Cuneo) Servizio Frame LED geometrici su misura → Hai un progetto simile? Inviaci misure e foto dello spazio: ti rispondiamo entro 24 ore con una valutazione e un preventivo gratuito. Altri lavori Soggiorno con LED lineari diagonali in cartongesso → Parete TV in cartongesso con LED indiretto → Cucina con soffitto a cassettoni LED in cartongesso → Iniziamo a Collaborare Parliamo deltuo progetto. Raccontaci la tua idea. Lavoriamo a Busca, Cuneo e nei comuni limitrofi. Ti risponderemo entro 24 ore con una valutazione e un preventivo gratuito. Telefono +39 388 999 5326 Zona operativa · Google Maps Busca, Cuneo e dintorni Risposta in Meno di 24 ore Instagram @rino_rinoo Scrivici su WhatsApp→ Nome Completo Email Telefono Descrivi il Progetto Invia Richiesta → I tuoi dati sono al sicuro con noi."
+  },
+  "/lavori/cucina-soffitto-cassettoni": {
+   "status": 200,
+   "title": "Cucina con soffitto a cassettoni LED in cartongesso a Busca | M.B Cartongesso",
+   "description": "Soffitto strutturato a cassettoni con profili LED integrati lungo i bordi degli incassi. Lavoro realizzato a Busca da M.B Cartongesso.",
+   "canonical": "https://www.mbcartongesso.com/lavori/cucina-soffitto-cassettoni",
+   "robots": "index, follow",
+   "xRobotsTag": null,
+   "gaTag": true,
+   "jsonLd": [
+    "{\"@context\":\"https://schema.org\",\"@type\":\"HomeAndConstructionBusiness\",\"@id\":\"https://www.mbcartongesso.com/#business\",\"name\":\"M.B Cartongesso\",\"alternateName\":\"Mr. Cartongesso\",\"description\":\"Specialisti in controsoffitti in cartongesso con sistemi LED integrati a Busca e Cuneo. Pareti attrezzate, illuminazione lineare e lavori residenziali e commerciali in Piemonte.\",\"url\":\"https://www.mbcartongesso.com\",\"logo\":\"https://www.mbcartongesso.com/images/logo-transparent.png\",\"image\":\"https://www.mbcartongesso.com/images/og-image.jpg\",\"telephone\":\"+393889995326\",\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"Busca\",\"addressRegion\":\"Piemonte\",\"postalCode\":\"12022\",\"addressCountry\":\"IT\"},\"areaServed\":[{\"@type\":\"City\",\"name\":\"Busca\"},{\"@type\":\"City\",\"name\":\"Cuneo\"},{\"@type\":\"State\",\"name\":\"Piemonte\"}],\"hasOfferCatalog\":{\"@type\":\"OfferCatalog\",\"name\":\"Servizi Cartongesso\",\"itemListElement\":[{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Controsoffitti LED\",\"description\":\"Soffitti in cartongesso a uno o più livelli con strip LED integrate. Luce indiretta, cornici luminose, profili lineari incassati a Busca e Cuneo.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Pareti Attrezzate in Cartongesso\",\"description\":\"Pareti TV, librerie e pannelli rivestimento con illuminazione LED integrata in Piemonte.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Cartongesso Residenziale\",\"description\":\"Partizioni interne, contropareti, coibentazione acustica e termica a Busca, Cuneo e provincia.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Illuminazione Lineare LED\",\"description\":\"Installazione di profili LED a incasso su soffitti piatti, inclinati o strutturati in Piemonte.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Frame LED Geometrici\",\"description\":\"Cornici e forme geometriche a LED per showroom, uffici e spazi residenziali di lusso.\"}}]},\"hasMap\":\"https://maps.google.com/?cid=17002881980493371117\",\"sameAs\":[\"https://www.instagram.com/rino_rinoo\",\"https://maps.google.com/?cid=17002881980493371117\"]}"
+   ],
+   "h1": [
+    "Cucina con soffitto a cassettoni LED in cartongesso a Busca"
+   ],
+   "ids": [
+    "contact",
+    "main-content"
+   ],
+   "links": [
+    "#main-content",
+    "/",
+    "/#contact",
+    "/#home",
+    "/#services",
+    "/#why",
+    "/#work",
+    "/cartongesso-residenziale",
+    "/controsoffitti-led",
+    "/frame-led-geometrici",
+    "/illuminazione-lineare",
+    "/lavori",
+    "/lavori/frame-led-geometrici",
+    "/lavori/parete-tv-led-indiretto",
+    "/lavori/soggiorno-led-pennello",
+    "/pareti-attrezzate",
+    "https://wa.me/393889995326",
+    "https://www.google.com/maps/place/M.B+Cartongesso/data=!4m2!3m1!1s0x0:0xebf65f137d3296ed",
+    "https://www.instagram.com/rino_rinoo",
+    "tel:+393889995326"
+   ],
+   "form": {
+    "action": "https://formspree.io/f/xrejwpvl",
+    "method": "POST",
+    "fields": [
+     "_subject|hidden|optional",
+     "_language|hidden|optional",
+     "name|text|required",
+     "email|email|required",
+     "phone|tel|optional",
+     "message|textarea|required"
+    ],
+    "subject": "Nuova richiesta preventivo — M.B Cartongesso"
+   },
+   "faq": [],
+   "copy": [
+    "Cucina — 2025 · M.B Cartongesso",
+    "Soffitto strutturato a cassettoni con profili LED integrati lungo i bordi degli incassi. La prima foto mostra la struttura durante la posa, la seconda il risultato finale con LED accesi.",
+    "Controsoffitti in cartongesso, anche con LED →",
+    "Hai un progetto simile? Inviaci misure e foto dello spazio: ti rispondiamo entro 24 ore con una valutazione e un preventivo gratuito.",
+    "Soggiorno con LED lineari diagonali in cartongesso →",
+    "Parete TV in cartongesso con LED indiretto →",
+    "Frame LED geometrici per showroom →",
+    "Raccontaci la tua idea. Lavoriamo a Busca, Cuneo e nei comuni limitrofi. Ti risponderemo entro 24 ore con una valutazione e un preventivo gratuito."
+   ],
+   "mainText": "Home › Lavori › Cucina — Soffitto a Cassettoni LED Cucina — 2025 · M.B Cartongesso Cucina con soffitto a cassettoni LED in cartongesso a Busca Soffitto strutturato a cassettoni con profili LED integrati lungo i bordi degli incassi. La prima foto mostra la struttura durante la posa, la seconda il risultato finale con LED accesi. Struttura del soffitto a livelli in cartongesso in cucina, durante la posa Cucina con soffitto LED finito Il lavoro in breve Ambiente Cucina Anno 2025 Luogo Busca (Cuneo) Servizio Controsoffitti in cartongesso, anche con LED → Hai un progetto simile? Inviaci misure e foto dello spazio: ti rispondiamo entro 24 ore con una valutazione e un preventivo gratuito. Altri lavori Soggiorno con LED lineari diagonali in cartongesso → Parete TV in cartongesso con LED indiretto → Frame LED geometrici per showroom → Iniziamo a Collaborare Parliamo deltuo progetto. Raccontaci la tua idea. Lavoriamo a Busca, Cuneo e nei comuni limitrofi. Ti risponderemo entro 24 ore con una valutazione e un preventivo gratuito. Telefono +39 388 999 5326 Zona operativa · Google Maps Busca, Cuneo e dintorni Risposta in Meno di 24 ore Instagram @rino_rinoo Scrivici su WhatsApp→ Nome Completo Email Telefono Descrivi il Progetto Invia Richiesta → I tuoi dati sono al sicuro con noi."
+  },
+  "/controsoffitti-led": {
+   "status": 200,
+   "title": "Controsoffitti LED a Busca e Cuneo | M.B Cartongesso",
+   "description": "Controsoffitti in cartongesso a Busca e Cuneo, lisci o con LED integrati, luce indiretta e profili lineari. Richiedi un preventivo gratuito.",
+   "canonical": "https://www.mbcartongesso.com/controsoffitti-led",
+   "robots": "index, follow",
+   "xRobotsTag": null,
+   "gaTag": true,
+   "jsonLd": [
+    "{\"@context\":\"https://schema.org\",\"@type\":\"HomeAndConstructionBusiness\",\"@id\":\"https://www.mbcartongesso.com/#business\",\"name\":\"M.B Cartongesso\",\"alternateName\":\"Mr. Cartongesso\",\"description\":\"Specialisti in controsoffitti in cartongesso con sistemi LED integrati a Busca e Cuneo. Pareti attrezzate, illuminazione lineare e lavori residenziali e commerciali in Piemonte.\",\"url\":\"https://www.mbcartongesso.com\",\"logo\":\"https://www.mbcartongesso.com/images/logo-transparent.png\",\"image\":\"https://www.mbcartongesso.com/images/og-image.jpg\",\"telephone\":\"+393889995326\",\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"Busca\",\"addressRegion\":\"Piemonte\",\"postalCode\":\"12022\",\"addressCountry\":\"IT\"},\"areaServed\":[{\"@type\":\"City\",\"name\":\"Busca\"},{\"@type\":\"City\",\"name\":\"Cuneo\"},{\"@type\":\"State\",\"name\":\"Piemonte\"}],\"hasOfferCatalog\":{\"@type\":\"OfferCatalog\",\"name\":\"Servizi Cartongesso\",\"itemListElement\":[{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Controsoffitti LED\",\"description\":\"Soffitti in cartongesso a uno o più livelli con strip LED integrate. Luce indiretta, cornici luminose, profili lineari incassati a Busca e Cuneo.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Pareti Attrezzate in Cartongesso\",\"description\":\"Pareti TV, librerie e pannelli rivestimento con illuminazione LED integrata in Piemonte.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Cartongesso Residenziale\",\"description\":\"Partizioni interne, contropareti, coibentazione acustica e termica a Busca, Cuneo e provincia.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Illuminazione Lineare LED\",\"description\":\"Installazione di profili LED a incasso su soffitti piatti, inclinati o strutturati in Piemonte.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Frame LED Geometrici\",\"description\":\"Cornici e forme geometriche a LED per showroom, uffici e spazi residenziali di lusso.\"}}]},\"hasMap\":\"https://maps.google.com/?cid=17002881980493371117\",\"sameAs\":[\"https://www.instagram.com/rino_rinoo\",\"https://maps.google.com/?cid=17002881980493371117\"]}"
+   ],
+   "h1": [
+    "Controsoffitti in Cartongessocon LED Integrati.a Busca e Cuneo"
+   ],
+   "ids": [
+    "contact",
+    "gallery",
+    "main-content"
+   ],
+   "links": [
+    "#contact",
+    "#gallery",
+    "#main-content",
+    "/",
+    "/#contact",
+    "/#home",
+    "/#services",
+    "/#why",
+    "/#work",
+    "/cartongesso-residenziale",
+    "/controsoffitti-led",
+    "/frame-led-geometrici",
+    "/illuminazione-lineare",
+    "/lavori",
+    "/lavori/cucina-soffitto-cassettoni",
+    "/pareti-attrezzate",
+    "https://wa.me/393889995326",
+    "https://www.google.com/maps/place/M.B+Cartongesso/data=!4m2!3m1!1s0x0:0xebf65f137d3296ed",
+    "https://www.instagram.com/rino_rinoo",
+    "tel:+393889995326"
+   ],
+   "form": {
+    "action": "https://formspree.io/f/xrejwpvl",
+    "method": "POST",
+    "fields": [
+     "_subject|hidden|optional",
+     "_language|hidden|optional",
+     "name|text|required",
+     "email|email|required",
+     "phone|tel|optional",
+     "message|textarea|required"
+    ],
+    "subject": "Nuova richiesta preventivo — M.B Cartongesso"
+   },
+   "faq": [
+    [
+     "Quanto spazio serve per un controsoffitto con LED?",
+     "L’abbassamento dipende dall’altezza del locale, dalla struttura e dai corpi illuminanti scelti. Valutiamo gli ingombri prima di definire il progetto, per mantenere proporzioni e altezze adatte all’ambiente."
+    ],
+    [
+     "Si può scegliere una luce calda o dimmerabile?",
+     "La temperatura di colore e la regolazione della luce si definiscono in fase di progetto. La possibilità di dimmerazione dipende dalla compatibilità tra strip, alimentatori e comandi."
+    ],
+    [
+     "Come si accede agli alimentatori per la manutenzione?",
+     "Il progetto deve prevedere punti di accesso agli alimentatori e ai collegamenti. Posizione e tipo di accesso vengono valutati insieme alla forma del controsoffitto."
+    ]
+   ],
+   "copy": [
+    "Soffitti eleganti a uno o più livelli con strip LED integrate, luce indiretta perimetrale e profili lineari incassati. Realizziamo interni di lusso a Busca, Cuneo e nella provincia di Cuneo, in Piemonte.",
+    "Realizziamo controsoffitti in cartongesso lisci, a uno o più livelli, per abitazioni e spazi commerciali; su richiesta li completiamo con LED integrati. I nostri controsoffitti in cartongesso trasformano ogni ambiente in uno spazio di design sofisticato. Utilizziamo lastre certificate e profili in acciaio galvanizzato di alta qualità, abbinati a sistemi LED personalizzabili (RGB, CCT, dimmer). Ogni progetto è studiato su misura per valorizzare la luce naturale e creare atmosfere scenografiche, sia in ambienti residenziali che commerciali.",
+    "01Luce indiretta perimetrale con effetto alone elegante",
+    "02Profili LED lineari a incasso per linee pulite e moderne",
+    "03Soffitti multi-livello per ambienti con volume e profondità",
+    "04Sistemi RGB, CCT e dimmer per ogni atmosfera",
+    "05Materiali certificati: resistenza al fuoco e all'umidità",
+    "06Progettazione e posa completamente su misura",
+    "Soffitto strutturato a cassettoni con profili LED integrati lungo i bordi degli incassi. La prima foto mostra la struttura durante la posa, la seconda il risultato finale con LED accesi.",
+    "FAQ · Controsoffitti LED",
+    "L’abbassamento dipende dall’altezza del locale, dalla struttura e dai corpi illuminanti scelti. Valutiamo gli ingombri prima di definire il progetto, per mantenere proporzioni e altezze adatte all’ambiente.",
+    "La temperatura di colore e la regolazione della luce si definiscono in fase di progetto. La possibilità di dimmerazione dipende dalla compatibilità tra strip, alimentatori e comandi.",
+    "Il progetto deve prevedere punti di accesso agli alimentatori e ai collegamenti. Posizione e tipo di accesso vengono valutati insieme alla forma del controsoffitto.",
+    "Raccontaci la tua idea. Lavoriamo a Busca, Cuneo e nei comuni limitrofi. Ti risponderemo entro 24 ore con una valutazione e un preventivo gratuito."
+   ],
+   "mainText": "Home › Servizi › Controsoffitti LED Controsoffitti LED Controsoffitti in Cartongesso con LED Integrati. a Busca e Cuneo Soffitti eleganti a uno o più livelli con strip LED integrate, luce indiretta perimetrale e profili lineari incassati. Realizziamo interni di lusso a Busca, Cuneo e nella provincia di Cuneo, in Piemonte. Preventivo Gratuito Vedi Progetti → Il Servizio Realizzato con precisione Realizziamo controsoffitti in cartongesso lisci, a uno o più livelli, per abitazioni e spazi commerciali; su richiesta li completiamo con LED integrati. I nostri controsoffitti in cartongesso trasformano ogni ambiente in uno spazio di design sofisticato. Utilizziamo lastre certificate e profili in acciaio galvanizzato di alta qualità, abbinati a sistemi LED personalizzabili (RGB, CCT, dimmer). Ogni progetto è studiato su misura per valorizzare la luce naturale e creare atmosfere scenografiche, sia in ambienti residenziali che commerciali. Parla con noi del tuo progetto → Cosa Include 01 Luce indiretta perimetrale con effetto alone elegante 02 Profili LED lineari a incasso per linee pulite e moderne 03 Soffitti multi-livello per ambienti con volume e profondità 04 Sistemi RGB, CCT e dimmer per ogni atmosfera 05 Materiali certificati: resistenza al fuoco e all'umidità 06 Progettazione e posa completamente su misura Progetti Realizzati I nostri lavori Cucina con soffitto a cassettoni LED in cartongesso a Busca Soffitto strutturato a cassettoni con profili LED integrati lungo i bordi degli incassi. La prima foto mostra la struttura durante la posa, la seconda il risultato finale con LED accesi. Guarda il lavoro → FAQ · Controsoffitti LED Domande frequenti Quanto spazio serve per un controsoffitto con LED? L’abbassamento dipende dall’altezza del locale, dalla struttura e dai corpi illuminanti scelti. Valutiamo gli ingombri prima di definire il progetto, per mantenere proporzioni e altezze adatte all’ambiente. Si può scegliere una luce calda o dimmerabile? La temperatura di colore e la regolazione della luce si definiscono in fase di progetto. La possibilità di dimmerazione dipende dalla compatibilità tra strip, alimentatori e comandi. Come si accede agli alimentatori per la manutenzione? Il progetto deve prevedere punti di accesso agli alimentatori e ai collegamenti. Posizione e tipo di accesso vengono valutati insieme alla forma del controsoffitto. Altri Servizi ▣Pareti Attrezzate→ ◈Frame LED Geometrici→ ◐Illuminazione Lineare→ ⬡Cartongesso Residenziale→ ← Torna alla Home Iniziamo a Collaborare Parliamo deltuo progetto. Raccontaci la tua idea. Lavoriamo a Busca, Cuneo e nei comuni limitrofi. Ti risponderemo entro 24 ore con una valutazione e un preventivo gratuito. Telefono +39 388 999 5326 Zona operativa · Google Maps Busca, Cuneo e dintorni Risposta in Meno di 24 ore Instagram @rino_rinoo Scrivici su WhatsApp→ Nome Completo Email Telefono Descrivi il Progetto Invia Richiesta → I tuoi dati sono al sicuro con noi."
+  },
+  "/pareti-attrezzate": {
+   "status": 200,
+   "title": "Pareti Attrezzate con LED a Busca e Cuneo | M.B Cartongesso",
+   "description": "Pareti attrezzate in cartongesso a Busca e Cuneo: pareti TV, librerie e nicchie su misura con illuminazione LED integrata. Preventivo gratuito.",
+   "canonical": "https://www.mbcartongesso.com/pareti-attrezzate",
+   "robots": "index, follow",
+   "xRobotsTag": null,
+   "gaTag": true,
+   "jsonLd": [
+    "{\"@context\":\"https://schema.org\",\"@type\":\"HomeAndConstructionBusiness\",\"@id\":\"https://www.mbcartongesso.com/#business\",\"name\":\"M.B Cartongesso\",\"alternateName\":\"Mr. Cartongesso\",\"description\":\"Specialisti in controsoffitti in cartongesso con sistemi LED integrati a Busca e Cuneo. Pareti attrezzate, illuminazione lineare e lavori residenziali e commerciali in Piemonte.\",\"url\":\"https://www.mbcartongesso.com\",\"logo\":\"https://www.mbcartongesso.com/images/logo-transparent.png\",\"image\":\"https://www.mbcartongesso.com/images/og-image.jpg\",\"telephone\":\"+393889995326\",\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"Busca\",\"addressRegion\":\"Piemonte\",\"postalCode\":\"12022\",\"addressCountry\":\"IT\"},\"areaServed\":[{\"@type\":\"City\",\"name\":\"Busca\"},{\"@type\":\"City\",\"name\":\"Cuneo\"},{\"@type\":\"State\",\"name\":\"Piemonte\"}],\"hasOfferCatalog\":{\"@type\":\"OfferCatalog\",\"name\":\"Servizi Cartongesso\",\"itemListElement\":[{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Controsoffitti LED\",\"description\":\"Soffitti in cartongesso a uno o più livelli con strip LED integrate. Luce indiretta, cornici luminose, profili lineari incassati a Busca e Cuneo.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Pareti Attrezzate in Cartongesso\",\"description\":\"Pareti TV, librerie e pannelli rivestimento con illuminazione LED integrata in Piemonte.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Cartongesso Residenziale\",\"description\":\"Partizioni interne, contropareti, coibentazione acustica e termica a Busca, Cuneo e provincia.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Illuminazione Lineare LED\",\"description\":\"Installazione di profili LED a incasso su soffitti piatti, inclinati o strutturati in Piemonte.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Frame LED Geometrici\",\"description\":\"Cornici e forme geometriche a LED per showroom, uffici e spazi residenziali di lusso.\"}}]},\"hasMap\":\"https://maps.google.com/?cid=17002881980493371117\",\"sameAs\":[\"https://www.instagram.com/rino_rinoo\",\"https://maps.google.com/?cid=17002881980493371117\"]}"
+   ],
+   "h1": [
+    "Pareti Attrezzate in Cartongessocon Illuminazione LED.a Busca e Cuneo"
+   ],
+   "ids": [
+    "contact",
+    "gallery",
+    "main-content"
+   ],
+   "links": [
+    "#contact",
+    "#gallery",
+    "#main-content",
+    "/",
+    "/#contact",
+    "/#home",
+    "/#services",
+    "/#why",
+    "/#work",
+    "/cartongesso-residenziale",
+    "/controsoffitti-led",
+    "/frame-led-geometrici",
+    "/illuminazione-lineare",
+    "/lavori",
+    "/lavori/parete-tv-led-indiretto",
+    "/pareti-attrezzate",
+    "https://wa.me/393889995326",
+    "https://www.google.com/maps/place/M.B+Cartongesso/data=!4m2!3m1!1s0x0:0xebf65f137d3296ed",
+    "https://www.instagram.com/rino_rinoo",
+    "tel:+393889995326"
+   ],
+   "form": {
+    "action": "https://formspree.io/f/xrejwpvl",
+    "method": "POST",
+    "fields": [
+     "_subject|hidden|optional",
+     "_language|hidden|optional",
+     "name|text|required",
+     "email|email|required",
+     "phone|tel|optional",
+     "message|textarea|required"
+    ],
+    "subject": "Nuova richiesta preventivo — M.B Cartongesso"
+   },
+   "faq": [
+    [
+     "La parete può essere realizzata su misura per TV e nicchie?",
+     "Dimensioni di TV, apparecchi e oggetti da esporre guidano il disegno di nicchie e ripiani. È utile comunicare le misure e le esigenze dei cavi prima della posa."
+    ],
+    [
+     "Il cartongesso può sostenere una televisione?",
+     "Il fissaggio va progettato in base al peso della TV, alla staffa e al supporto disponibile. Eventuali rinforzi devono essere previsti prima della chiusura della struttura."
+    ],
+    [
+     "È possibile nascondere i cavi senza perdere l’accesso?",
+     "Passaggi dei cavi e punti di accesso si possono integrare nel progetto. Occorre definire prese, dispositivi e necessità di manutenzione prima delle finiture."
+    ]
+   ],
+   "copy": [
+    "Pareti TV, librerie e pannelli decorativi in cartongesso con illuminazione LED integrata. Materiali pregiati, finiture impeccabili e design su misura per ogni ambiente a Busca, Cuneo e Piemonte.",
+    "Le nostre pareti attrezzate in cartongesso combinano funzionalità e design per trasformare qualsiasi parete in un elemento architettonico di grande impatto. Dalla parete TV con retroilluminazione LED ai pannelli rivestiti in legno con luce integrata, ogni progetto è realizzato su misura con materiali di alta qualità.",
+    "01Pareti TV con retroilluminazione LED indiretta perimetrale",
+    "02Pannelli in legno, tessuto o laccato con LED integrato",
+    "03Nicchie, mensole e librerie su misura in cartongesso",
+    "04Illuminazione dimmerabile e personalizzabile per ogni ora",
+    "05Finiture a stucco, verniciatura e rivestimento premium",
+    "06Progettazione 3D inclusa per visualizzare il risultato",
+    "Per una parete TV servono le misure dello schermo e della staffa; per una nicchia, quelle degli oggetti da esporre. Definiamo ingombri e punti luce prima di chiudere la struttura.",
+    "Se il progetto include LED, predisponiamo spazi per profili, cablaggi e accesso agli alimentatori. Foto e pianta aiutano a discutere finiture e proporzioni.",
+    "Pannello in cartongesso con incasso per TV e illuminazione LED indiretta perimetrale. L'effetto alone crea una scenografia sofisticata e discreta.",
+    "FAQ · Pareti Attrezzate",
+    "Dimensioni di TV, apparecchi e oggetti da esporre guidano il disegno di nicchie e ripiani. È utile comunicare le misure e le esigenze dei cavi prima della posa.",
+    "Il fissaggio va progettato in base al peso della TV, alla staffa e al supporto disponibile. Eventuali rinforzi devono essere previsti prima della chiusura della struttura.",
+    "Passaggi dei cavi e punti di accesso si possono integrare nel progetto. Occorre definire prese, dispositivi e necessità di manutenzione prima delle finiture.",
+    "Raccontaci la tua idea. Lavoriamo a Busca, Cuneo e nei comuni limitrofi. Ti risponderemo entro 24 ore con una valutazione e un preventivo gratuito."
+   ],
+   "mainText": "Home › Servizi › Pareti Attrezzate Pareti Attrezzate Pareti Attrezzate in Cartongesso con Illuminazione LED. a Busca e Cuneo Pareti TV, librerie e pannelli decorativi in cartongesso con illuminazione LED integrata. Materiali pregiati, finiture impeccabili e design su misura per ogni ambiente a Busca, Cuneo e Piemonte. Preventivo Gratuito Vedi Progetti → Il Servizio Realizzato con precisione Le nostre pareti attrezzate in cartongesso combinano funzionalità e design per trasformare qualsiasi parete in un elemento architettonico di grande impatto. Dalla parete TV con retroilluminazione LED ai pannelli rivestiti in legno con luce integrata, ogni progetto è realizzato su misura con materiali di alta qualità. Parla con noi del tuo progetto → Cosa Include 01 Pareti TV con retroilluminazione LED indiretta perimetrale 02 Pannelli in legno, tessuto o laccato con LED integrato 03 Nicchie, mensole e librerie su misura in cartongesso 04 Illuminazione dimmerabile e personalizzabile per ogni ora 05 Finiture a stucco, verniciatura e rivestimento premium 06 Progettazione 3D inclusa per visualizzare il risultato Progetti Realizzati I nostri lavori Cartongesso su misura: partiamo dalla stanza Per una parete TV servono le misure dello schermo e della staffa; per una nicchia, quelle degli oggetti da esporre. Definiamo ingombri e punti luce prima di chiudere la struttura. Integrare luce e cavi Se il progetto include LED, predisponiamo spazi per profili, cablaggi e accesso agli alimentatori. Foto e pianta aiutano a discutere finiture e proporzioni. Parete TV in cartongesso con LED indiretto a Busca Pannello in cartongesso con incasso per TV e illuminazione LED indiretta perimetrale. L'effetto alone crea una scenografia sofisticata e discreta. Guarda il lavoro → FAQ · Pareti Attrezzate Domande frequenti La parete può essere realizzata su misura per TV e nicchie? Dimensioni di TV, apparecchi e oggetti da esporre guidano il disegno di nicchie e ripiani. È utile comunicare le misure e le esigenze dei cavi prima della posa. Il cartongesso può sostenere una televisione? Il fissaggio va progettato in base al peso della TV, alla staffa e al supporto disponibile. Eventuali rinforzi devono essere previsti prima della chiusura della struttura. È possibile nascondere i cavi senza perdere l’accesso? Passaggi dei cavi e punti di accesso si possono integrare nel progetto. Occorre definire prese, dispositivi e necessità di manutenzione prima delle finiture. Altri Servizi ✦Controsoffitti LED→ ◈Frame LED Geometrici→ ◐Illuminazione Lineare→ ⬡Cartongesso Residenziale→ ← Torna alla Home Iniziamo a Collaborare Parliamo deltuo progetto. Raccontaci la tua idea. Lavoriamo a Busca, Cuneo e nei comuni limitrofi. Ti risponderemo entro 24 ore con una valutazione e un preventivo gratuito. Telefono +39 388 999 5326 Zona operativa · Google Maps Busca, Cuneo e dintorni Risposta in Meno di 24 ore Instagram @rino_rinoo Scrivici su WhatsApp→ Nome Completo Email Telefono Descrivi il Progetto Invia Richiesta → I tuoi dati sono al sicuro con noi."
+  },
+  "/frame-led-geometrici": {
+   "status": 200,
+   "title": "Frame LED Geometrici a Busca e Cuneo | M.B Cartongesso",
+   "description": "Frame LED geometrici su misura a Busca e Cuneo per abitazioni, showroom e uffici. Cornici luminose e forme personalizzate. Preventivo gratuito.",
+   "canonical": "https://www.mbcartongesso.com/frame-led-geometrici",
+   "robots": "index, follow",
+   "xRobotsTag": null,
+   "gaTag": true,
+   "jsonLd": [
+    "{\"@context\":\"https://schema.org\",\"@type\":\"HomeAndConstructionBusiness\",\"@id\":\"https://www.mbcartongesso.com/#business\",\"name\":\"M.B Cartongesso\",\"alternateName\":\"Mr. Cartongesso\",\"description\":\"Specialisti in controsoffitti in cartongesso con sistemi LED integrati a Busca e Cuneo. Pareti attrezzate, illuminazione lineare e lavori residenziali e commerciali in Piemonte.\",\"url\":\"https://www.mbcartongesso.com\",\"logo\":\"https://www.mbcartongesso.com/images/logo-transparent.png\",\"image\":\"https://www.mbcartongesso.com/images/og-image.jpg\",\"telephone\":\"+393889995326\",\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"Busca\",\"addressRegion\":\"Piemonte\",\"postalCode\":\"12022\",\"addressCountry\":\"IT\"},\"areaServed\":[{\"@type\":\"City\",\"name\":\"Busca\"},{\"@type\":\"City\",\"name\":\"Cuneo\"},{\"@type\":\"State\",\"name\":\"Piemonte\"}],\"hasOfferCatalog\":{\"@type\":\"OfferCatalog\",\"name\":\"Servizi Cartongesso\",\"itemListElement\":[{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Controsoffitti LED\",\"description\":\"Soffitti in cartongesso a uno o più livelli con strip LED integrate. Luce indiretta, cornici luminose, profili lineari incassati a Busca e Cuneo.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Pareti Attrezzate in Cartongesso\",\"description\":\"Pareti TV, librerie e pannelli rivestimento con illuminazione LED integrata in Piemonte.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Cartongesso Residenziale\",\"description\":\"Partizioni interne, contropareti, coibentazione acustica e termica a Busca, Cuneo e provincia.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Illuminazione Lineare LED\",\"description\":\"Installazione di profili LED a incasso su soffitti piatti, inclinati o strutturati in Piemonte.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Frame LED Geometrici\",\"description\":\"Cornici e forme geometriche a LED per showroom, uffici e spazi residenziali di lusso.\"}}]},\"hasMap\":\"https://maps.google.com/?cid=17002881980493371117\",\"sameAs\":[\"https://www.instagram.com/rino_rinoo\",\"https://maps.google.com/?cid=17002881980493371117\"]}"
+   ],
+   "h1": [
+    "Frame LED Geometricisu Misura.a Busca e Cuneo"
+   ],
+   "ids": [
+    "contact",
+    "gallery",
+    "main-content"
+   ],
+   "links": [
+    "#contact",
+    "#gallery",
+    "#main-content",
+    "/",
+    "/#contact",
+    "/#home",
+    "/#services",
+    "/#why",
+    "/#work",
+    "/cartongesso-residenziale",
+    "/controsoffitti-led",
+    "/frame-led-geometrici",
+    "/illuminazione-lineare",
+    "/lavori",
+    "/lavori/frame-led-geometrici",
+    "/pareti-attrezzate",
+    "https://wa.me/393889995326",
+    "https://www.google.com/maps/place/M.B+Cartongesso/data=!4m2!3m1!1s0x0:0xebf65f137d3296ed",
+    "https://www.instagram.com/rino_rinoo",
+    "tel:+393889995326"
+   ],
+   "form": {
+    "action": "https://formspree.io/f/xrejwpvl",
+    "method": "POST",
+    "fields": [
+     "_subject|hidden|optional",
+     "_language|hidden|optional",
+     "name|text|required",
+     "email|email|required",
+     "phone|tel|optional",
+     "message|textarea|required"
+    ],
+    "subject": "Nuova richiesta preventivo — M.B Cartongesso"
+   },
+   "faq": [
+    [
+     "Si possono personalizzare forma e dimensioni dei frame?",
+     "La geometria viene studiata in base allo spazio, all’arredo e all’effetto luminoso desiderato. Una foto e le misure dell’ambiente aiutano a valutare una proposta."
+    ],
+    [
+     "I frame LED bastano per illuminare tutta la stanza?",
+     "Dipende dalla superficie, dall’altezza e dalla potenza dei LED. Valutiamo se usarli come luce principale o abbinarli ad altri punti luce; l’effetto decorativo da solo non garantisce un’illuminazione sufficiente."
+    ],
+    [
+     "Si possono inserire in un soffitto esistente?",
+     "Prima di confermarlo occorre verificare struttura, spazio disponibile e percorso dell’alimentazione. La soluzione cambia tra un controsoffitto già presente e un soffitto da realizzare."
+    ]
+   ],
+   "copy": [
+    "Cornici e forme geometriche a LED per showroom, uffici e spazi residenziali di lusso. Design d'impatto, grandi formati e composizioni sovrapposte realizzate su misura a Busca, Cuneo e Piemonte.",
+    "I frame LED geometrici sono la soluzione ideale per chi vuole distinguersi con un'illuminazione di design unica. Realizziamo composizioni con cornici rettangolari, trapezoidali o completamente libere, sovrapposte e inclinate per creare effetti scenografici di grande impatto visivo. Ogni frame è costruito su misura con profili LED ad alta luminosità.",
+    "01Forme rettangolari, trapezoidali o completamente libere",
+    "02Cornici sovrapposte e inclinate per effetti scenografici",
+    "03Grande formato fino a diversi metri per lato",
+    "04LED ad alta luminosità con resa cromatica CRI 90+",
+    "05Installazione a soffitto o a parete su struttura metallica",
+    "06Adatto per showroom, negozi, uffici e abitazioni di lusso",
+    "Composizione geometrica con cornici LED di grande formato sovrapposte e inclinate. Progetto per spazio commerciale di alto livello.",
+    "FAQ · Frame LED Geometrici",
+    "La geometria viene studiata in base allo spazio, all’arredo e all’effetto luminoso desiderato. Una foto e le misure dell’ambiente aiutano a valutare una proposta.",
+    "Dipende dalla superficie, dall’altezza e dalla potenza dei LED. Valutiamo se usarli come luce principale o abbinarli ad altri punti luce; l’effetto decorativo da solo non garantisce un’illuminazione sufficiente.",
+    "Prima di confermarlo occorre verificare struttura, spazio disponibile e percorso dell’alimentazione. La soluzione cambia tra un controsoffitto già presente e un soffitto da realizzare.",
+    "Raccontaci la tua idea. Lavoriamo a Busca, Cuneo e nei comuni limitrofi. Ti risponderemo entro 24 ore con una valutazione e un preventivo gratuito."
+   ],
+   "mainText": "Home › Servizi › Frame LED Geometrici Frame LED Geometrici Frame LED Geometrici su Misura. a Busca e Cuneo Cornici e forme geometriche a LED per showroom, uffici e spazi residenziali di lusso. Design d'impatto, grandi formati e composizioni sovrapposte realizzate su misura a Busca, Cuneo e Piemonte. Preventivo Gratuito Vedi Progetti → Il Servizio Realizzato con precisione I frame LED geometrici sono la soluzione ideale per chi vuole distinguersi con un'illuminazione di design unica. Realizziamo composizioni con cornici rettangolari, trapezoidali o completamente libere, sovrapposte e inclinate per creare effetti scenografici di grande impatto visivo. Ogni frame è costruito su misura con profili LED ad alta luminosità. Parla con noi del tuo progetto → Cosa Include 01 Forme rettangolari, trapezoidali o completamente libere 02 Cornici sovrapposte e inclinate per effetti scenografici 03 Grande formato fino a diversi metri per lato 04 LED ad alta luminosità con resa cromatica CRI 90+ 05 Installazione a soffitto o a parete su struttura metallica 06 Adatto per showroom, negozi, uffici e abitazioni di lusso Progetti Realizzati I nostri lavori Frame LED geometrici per showroom a Busca Composizione geometrica con cornici LED di grande formato sovrapposte e inclinate. Progetto per spazio commerciale di alto livello. Guarda il lavoro → FAQ · Frame LED Geometrici Domande frequenti Si possono personalizzare forma e dimensioni dei frame? La geometria viene studiata in base allo spazio, all’arredo e all’effetto luminoso desiderato. Una foto e le misure dell’ambiente aiutano a valutare una proposta. I frame LED bastano per illuminare tutta la stanza? Dipende dalla superficie, dall’altezza e dalla potenza dei LED. Valutiamo se usarli come luce principale o abbinarli ad altri punti luce; l’effetto decorativo da solo non garantisce un’illuminazione sufficiente. Si possono inserire in un soffitto esistente? Prima di confermarlo occorre verificare struttura, spazio disponibile e percorso dell’alimentazione. La soluzione cambia tra un controsoffitto già presente e un soffitto da realizzare. Altri Servizi ✦Controsoffitti LED→ ▣Pareti Attrezzate→ ◐Illuminazione Lineare→ ⬡Cartongesso Residenziale→ ← Torna alla Home Iniziamo a Collaborare Parliamo deltuo progetto. Raccontaci la tua idea. Lavoriamo a Busca, Cuneo e nei comuni limitrofi. Ti risponderemo entro 24 ore con una valutazione e un preventivo gratuito. Telefono +39 388 999 5326 Zona operativa · Google Maps Busca, Cuneo e dintorni Risposta in Meno di 24 ore Instagram @rino_rinoo Scrivici su WhatsApp→ Nome Completo Email Telefono Descrivi il Progetto Invia Richiesta → I tuoi dati sono al sicuro con noi."
+  },
+  "/cartongesso-residenziale": {
+   "status": 200,
+   "title": "Pareti in cartongesso a Busca e Cuneo | M.B Cartongesso",
+   "description": "Pareti divisorie e contropareti in cartongesso a Busca e Cuneo, con isolamento acustico e termico, stuccatura e finiture. Preventivo gratuito.",
+   "canonical": "https://www.mbcartongesso.com/cartongesso-residenziale",
+   "robots": "index, follow",
+   "xRobotsTag": null,
+   "gaTag": true,
+   "jsonLd": [
+    "{\"@context\":\"https://schema.org\",\"@type\":\"HomeAndConstructionBusiness\",\"@id\":\"https://www.mbcartongesso.com/#business\",\"name\":\"M.B Cartongesso\",\"alternateName\":\"Mr. Cartongesso\",\"description\":\"Specialisti in controsoffitti in cartongesso con sistemi LED integrati a Busca e Cuneo. Pareti attrezzate, illuminazione lineare e lavori residenziali e commerciali in Piemonte.\",\"url\":\"https://www.mbcartongesso.com\",\"logo\":\"https://www.mbcartongesso.com/images/logo-transparent.png\",\"image\":\"https://www.mbcartongesso.com/images/og-image.jpg\",\"telephone\":\"+393889995326\",\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"Busca\",\"addressRegion\":\"Piemonte\",\"postalCode\":\"12022\",\"addressCountry\":\"IT\"},\"areaServed\":[{\"@type\":\"City\",\"name\":\"Busca\"},{\"@type\":\"City\",\"name\":\"Cuneo\"},{\"@type\":\"State\",\"name\":\"Piemonte\"}],\"hasOfferCatalog\":{\"@type\":\"OfferCatalog\",\"name\":\"Servizi Cartongesso\",\"itemListElement\":[{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Controsoffitti LED\",\"description\":\"Soffitti in cartongesso a uno o più livelli con strip LED integrate. Luce indiretta, cornici luminose, profili lineari incassati a Busca e Cuneo.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Pareti Attrezzate in Cartongesso\",\"description\":\"Pareti TV, librerie e pannelli rivestimento con illuminazione LED integrata in Piemonte.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Cartongesso Residenziale\",\"description\":\"Partizioni interne, contropareti, coibentazione acustica e termica a Busca, Cuneo e provincia.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Illuminazione Lineare LED\",\"description\":\"Installazione di profili LED a incasso su soffitti piatti, inclinati o strutturati in Piemonte.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Frame LED Geometrici\",\"description\":\"Cornici e forme geometriche a LED per showroom, uffici e spazi residenziali di lusso.\"}}]},\"hasMap\":\"https://maps.google.com/?cid=17002881980493371117\",\"sameAs\":[\"https://www.instagram.com/rino_rinoo\",\"https://maps.google.com/?cid=17002881980493371117\"]}"
+   ],
+   "h1": [
+    "Pareti in cartongessoResidenziale.a Busca e Cuneo"
+   ],
+   "ids": [
+    "contact",
+    "gallery",
+    "main-content"
+   ],
+   "links": [
+    "#contact",
+    "#gallery",
+    "#main-content",
+    "/",
+    "/#contact",
+    "/#home",
+    "/#services",
+    "/#why",
+    "/#work",
+    "/cartongesso-residenziale",
+    "/controsoffitti-led",
+    "/frame-led-geometrici",
+    "/illuminazione-lineare",
+    "/lavori",
+    "/pareti-attrezzate",
+    "https://wa.me/393889995326",
+    "https://www.google.com/maps/place/M.B+Cartongesso/data=!4m2!3m1!1s0x0:0xebf65f137d3296ed",
+    "https://www.instagram.com/rino_rinoo",
+    "tel:+393889995326"
+   ],
+   "form": {
+    "action": "https://formspree.io/f/xrejwpvl",
+    "method": "POST",
+    "fields": [
+     "_subject|hidden|optional",
+     "_language|hidden|optional",
+     "name|text|required",
+     "email|email|required",
+     "phone|tel|optional",
+     "message|textarea|required"
+    ],
+    "subject": "Nuova richiesta preventivo — M.B Cartongesso"
+   },
+   "faq": [
+    [
+     "Si possono creare nuove stanze con pareti in cartongesso?",
+     "Le pareti divisorie possono ridistribuire gli spazi interni. Prima di procedere vanno valutati impianti, requisiti degli ambienti ed eventuali pratiche edilizie con il tecnico competente."
+    ],
+    [
+     "Il cartongesso è adatto anche a bagni e ambienti umidi?",
+     "Servono lastre e sistemi adatti alle condizioni del locale. Nelle zone esposte direttamente all’acqua occorre valutare anche impermeabilizzazione e finiture: una lastra resistente all’umidità non basta da sola."
+    ],
+    [
+     "Si può migliorare l’isolamento acustico di una parete?",
+     "Una soluzione con struttura, lastre e materiale isolante adeguati può contribuire a ridurre il rumore. Il risultato dipende dall’intero sistema, dai collegamenti e dalle condizioni dell’edificio; va valutato sul posto."
+    ]
+   ],
+   "copy": [
+    "Partizioni interne, contropareti e coibentazione acustica e termica per ristrutturazioni residenziali a Busca, Cuneo e nella provincia di Cuneo, in Piemonte. Rifinitura e stucco professionale.",
+    "Il cartongesso residenziale è la soluzione più versatile ed efficiente per chi vuole ristrutturare o riorganizzare gli spazi interni. Realizziamo pareti divisorie, contropareti e sistemi di coibentazione acustica e termica con lastre certificate di alta qualità. La rifinitura a stucco e la verniciatura sono eseguite con cura artigianale.",
+    "01Pareti divisorie in cartongesso per ridisegnare gli spazi",
+    "02Contropareti con isolamento acustico e termico certificato",
+    "03Lastre antiumidità per bagni, cucine e spazi tecnici",
+    "04Rifinitura a stucco e verniciatura professionale inclusa",
+    "05Interventi rapidi con minima polvere e disturbo",
+    "06Soluzioni conformi alle normative vigenti",
+    "Verifichiamo supporti e misure, poi tracciamo la struttura e pianifichiamo passaggi degli impianti e rinforzi. Il tipo di lastra si sceglie in base all’ambiente e alle esigenze del lavoro.",
+    "Dopo la posa si trattano giunti e fissaggi. Nel preventivo è utile distinguere la preparazione della superficie dalle finiture successive, come la tinteggiatura.",
+    "Indica il comune, le misure approssimative, il tipo di intervento e la finitura desiderata. Allega foto se disponibili. Contano anche struttura, numero e tipo di lastre, isolamento, altezza e accesso al cantiere.",
+    "FAQ · Cartongesso Residenziale",
+    "Le pareti divisorie possono ridistribuire gli spazi interni. Prima di procedere vanno valutati impianti, requisiti degli ambienti ed eventuali pratiche edilizie con il tecnico competente.",
+    "Servono lastre e sistemi adatti alle condizioni del locale. Nelle zone esposte direttamente all’acqua occorre valutare anche impermeabilizzazione e finiture: una lastra resistente all’umidità non basta da sola.",
+    "Una soluzione con struttura, lastre e materiale isolante adeguati può contribuire a ridurre il rumore. Il risultato dipende dall’intero sistema, dai collegamenti e dalle condizioni dell’edificio; va valutato sul posto.",
+    "Raccontaci la tua idea. Lavoriamo a Busca, Cuneo e nei comuni limitrofi. Ti risponderemo entro 24 ore con una valutazione e un preventivo gratuito."
+   ],
+   "mainText": "Home › Servizi › Cartongesso Residenziale Cartongesso Residenziale Pareti in cartongesso Residenziale. a Busca e Cuneo Partizioni interne, contropareti e coibentazione acustica e termica per ristrutturazioni residenziali a Busca, Cuneo e nella provincia di Cuneo, in Piemonte. Rifinitura e stucco professionale. Preventivo Gratuito Vedi Progetti → Il Servizio Realizzato con precisione Il cartongesso residenziale è la soluzione più versatile ed efficiente per chi vuole ristrutturare o riorganizzare gli spazi interni. Realizziamo pareti divisorie, contropareti e sistemi di coibentazione acustica e termica con lastre certificate di alta qualità. La rifinitura a stucco e la verniciatura sono eseguite con cura artigianale. Parla con noi del tuo progetto → Cosa Include 01 Pareti divisorie in cartongesso per ridisegnare gli spazi 02 Contropareti con isolamento acustico e termico certificato 03 Lastre antiumidità per bagni, cucine e spazi tecnici 04 Rifinitura a stucco e verniciatura professionale inclusa 05 Interventi rapidi con minima polvere e disturbo 06 Soluzioni conformi alle normative vigenti Progetti Realizzati I nostri lavori Montaggio del cartongesso: dal tracciamento alla posa Verifichiamo supporti e misure, poi tracciamo la struttura e pianifichiamo passaggi degli impianti e rinforzi. Il tipo di lastra si sceglie in base all’ambiente e alle esigenze del lavoro. Giunti, stuccatura e finitura Dopo la posa si trattano giunti e fissaggi. Nel preventivo è utile distinguere la preparazione della superficie dalle finiture successive, come la tinteggiatura. Cosa inviare per un preventivo Indica il comune, le misure approssimative, il tipo di intervento e la finitura desiderata. Allega foto se disponibili. Contano anche struttura, numero e tipo di lastre, isolamento, altezza e accesso al cantiere. FAQ · Cartongesso Residenziale Domande frequenti Si possono creare nuove stanze con pareti in cartongesso? Le pareti divisorie possono ridistribuire gli spazi interni. Prima di procedere vanno valutati impianti, requisiti degli ambienti ed eventuali pratiche edilizie con il tecnico competente. Il cartongesso è adatto anche a bagni e ambienti umidi? Servono lastre e sistemi adatti alle condizioni del locale. Nelle zone esposte direttamente all’acqua occorre valutare anche impermeabilizzazione e finiture: una lastra resistente all’umidità non basta da sola. Si può migliorare l’isolamento acustico di una parete? Una soluzione con struttura, lastre e materiale isolante adeguati può contribuire a ridurre il rumore. Il risultato dipende dall’intero sistema, dai collegamenti e dalle condizioni dell’edificio; va valutato sul posto. Altri Servizi ✦Controsoffitti LED→ ▣Pareti Attrezzate→ ◐Illuminazione Lineare→ ◈Frame LED Geometrici→ ← Torna alla Home Iniziamo a Collaborare Parliamo deltuo progetto. Raccontaci la tua idea. Lavoriamo a Busca, Cuneo e nei comuni limitrofi. Ti risponderemo entro 24 ore con una valutazione e un preventivo gratuito. Telefono +39 388 999 5326 Zona operativa · Google Maps Busca, Cuneo e dintorni Risposta in Meno di 24 ore Instagram @rino_rinoo Scrivici su WhatsApp→ Nome Completo Email Telefono Descrivi il Progetto Invia Richiesta → I tuoi dati sono al sicuro con noi."
+  },
+  "/illuminazione-lineare": {
+   "status": 200,
+   "title": "Illuminazione Lineare LED a Busca e Cuneo | M.B Cartongesso",
+   "description": "Illuminazione lineare a Busca e Cuneo: profili LED a incasso in soffitti e pareti in cartongesso, con linee su misura. Preventivo gratuito.",
+   "canonical": "https://www.mbcartongesso.com/illuminazione-lineare",
+   "robots": "index, follow",
+   "xRobotsTag": null,
+   "gaTag": true,
+   "jsonLd": [
+    "{\"@context\":\"https://schema.org\",\"@type\":\"HomeAndConstructionBusiness\",\"@id\":\"https://www.mbcartongesso.com/#business\",\"name\":\"M.B Cartongesso\",\"alternateName\":\"Mr. Cartongesso\",\"description\":\"Specialisti in controsoffitti in cartongesso con sistemi LED integrati a Busca e Cuneo. Pareti attrezzate, illuminazione lineare e lavori residenziali e commerciali in Piemonte.\",\"url\":\"https://www.mbcartongesso.com\",\"logo\":\"https://www.mbcartongesso.com/images/logo-transparent.png\",\"image\":\"https://www.mbcartongesso.com/images/og-image.jpg\",\"telephone\":\"+393889995326\",\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"Busca\",\"addressRegion\":\"Piemonte\",\"postalCode\":\"12022\",\"addressCountry\":\"IT\"},\"areaServed\":[{\"@type\":\"City\",\"name\":\"Busca\"},{\"@type\":\"City\",\"name\":\"Cuneo\"},{\"@type\":\"State\",\"name\":\"Piemonte\"}],\"hasOfferCatalog\":{\"@type\":\"OfferCatalog\",\"name\":\"Servizi Cartongesso\",\"itemListElement\":[{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Controsoffitti LED\",\"description\":\"Soffitti in cartongesso a uno o più livelli con strip LED integrate. Luce indiretta, cornici luminose, profili lineari incassati a Busca e Cuneo.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Pareti Attrezzate in Cartongesso\",\"description\":\"Pareti TV, librerie e pannelli rivestimento con illuminazione LED integrata in Piemonte.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Cartongesso Residenziale\",\"description\":\"Partizioni interne, contropareti, coibentazione acustica e termica a Busca, Cuneo e provincia.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Illuminazione Lineare LED\",\"description\":\"Installazione di profili LED a incasso su soffitti piatti, inclinati o strutturati in Piemonte.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Frame LED Geometrici\",\"description\":\"Cornici e forme geometriche a LED per showroom, uffici e spazi residenziali di lusso.\"}}]},\"hasMap\":\"https://maps.google.com/?cid=17002881980493371117\",\"sameAs\":[\"https://www.instagram.com/rino_rinoo\",\"https://maps.google.com/?cid=17002881980493371117\"]}"
+   ],
+   "h1": [
+    "Profili LED Linearia Incasso.a Busca e Cuneo"
+   ],
+   "ids": [
+    "contact",
+    "gallery",
+    "main-content"
+   ],
+   "links": [
+    "#contact",
+    "#gallery",
+    "#main-content",
+    "/",
+    "/#contact",
+    "/#home",
+    "/#services",
+    "/#why",
+    "/#work",
+    "/cartongesso-residenziale",
+    "/controsoffitti-led",
+    "/frame-led-geometrici",
+    "/illuminazione-lineare",
+    "/lavori",
+    "/lavori/soggiorno-led-pennello",
+    "/pareti-attrezzate",
+    "https://wa.me/393889995326",
+    "https://www.google.com/maps/place/M.B+Cartongesso/data=!4m2!3m1!1s0x0:0xebf65f137d3296ed",
+    "https://www.instagram.com/rino_rinoo",
+    "tel:+393889995326"
+   ],
+   "form": {
+    "action": "https://formspree.io/f/xrejwpvl",
+    "method": "POST",
+    "fields": [
+     "_subject|hidden|optional",
+     "_language|hidden|optional",
+     "name|text|required",
+     "email|email|required",
+     "phone|tel|optional",
+     "message|textarea|required"
+    ],
+    "subject": "Nuova richiesta preventivo — M.B Cartongesso"
+   },
+   "faq": [
+    [
+     "Dove si possono integrare i profili LED lineari?",
+     "Si possono studiare linee luminose in soffitti, pareti o nicchie in cartongesso. La posizione dipende dalla struttura e dall’effetto desiderato: luce diretta, indiretta o d’accento."
+    ],
+    [
+     "Come si evita di vedere i singoli punti LED?",
+     "La continuità della luce dipende da strip, diffusore e profondità del profilo. Questi elementi vanno scelti insieme, considerando anche la distanza da cui si osserva la linea luminosa."
+    ],
+    [
+     "Quando bisogna decidere la posizione delle linee luminose?",
+     "Prima di chiudere e rifinire il cartongesso, così da predisporre profili, cablaggi e accesso agli alimentatori. Una modifica successiva può richiedere interventi sulle finiture."
+    ]
+   ],
+   "copy": [
+    "Installiamo profili LED flush a incasso su soffitti piatti, inclinati o strutturati. Linee pulite, effetto premium e illuminazione su misura per ogni tipologia di spazio a Busca, Cuneo e Piemonte.",
+    "L'illuminazione lineare LED rappresenta il punto di incontro tra architettura e luce. Installiamo profili LED flush completamente incassati nel cartongesso, invisibili quando spenti e sorprendenti quando accesi. Realizziamo linee rette, diagonali, incrociate e composizioni geometriche su soffitti piatti, inclinati o con strutture complesse.",
+    "01Profili flush completamente incassati: invisibili da spenti",
+    "02Soffitti piatti, inclinati e strutturati senza limitazioni",
+    "03Linee rette, diagonali e incrociate per ogni design",
+    "04LED CRI 90+ per una resa cromatica naturale e fedele",
+    "05Sistemi dimmer e CCT per regolare colore e intensità",
+    "06Installazione pulita e precisa con finiture a regola d'arte",
+    "Controsoffitto a doppio livello con profili LED diagonali che creano linee dinamiche. Luce perimetrale e parete TV attrezzata in cartongesso inclusi nel progetto.",
+    "FAQ · Illuminazione Lineare",
+    "Si possono studiare linee luminose in soffitti, pareti o nicchie in cartongesso. La posizione dipende dalla struttura e dall’effetto desiderato: luce diretta, indiretta o d’accento.",
+    "La continuità della luce dipende da strip, diffusore e profondità del profilo. Questi elementi vanno scelti insieme, considerando anche la distanza da cui si osserva la linea luminosa.",
+    "Prima di chiudere e rifinire il cartongesso, così da predisporre profili, cablaggi e accesso agli alimentatori. Una modifica successiva può richiedere interventi sulle finiture.",
+    "Raccontaci la tua idea. Lavoriamo a Busca, Cuneo e nei comuni limitrofi. Ti risponderemo entro 24 ore con una valutazione e un preventivo gratuito."
+   ],
+   "mainText": "Home › Servizi › Illuminazione Lineare Illuminazione Lineare Profili LED Lineari a Incasso. a Busca e Cuneo Installiamo profili LED flush a incasso su soffitti piatti, inclinati o strutturati. Linee pulite, effetto premium e illuminazione su misura per ogni tipologia di spazio a Busca, Cuneo e Piemonte. Preventivo Gratuito Vedi Progetti → Il Servizio Realizzato con precisione L'illuminazione lineare LED rappresenta il punto di incontro tra architettura e luce. Installiamo profili LED flush completamente incassati nel cartongesso, invisibili quando spenti e sorprendenti quando accesi. Realizziamo linee rette, diagonali, incrociate e composizioni geometriche su soffitti piatti, inclinati o con strutture complesse. Parla con noi del tuo progetto → Cosa Include 01 Profili flush completamente incassati: invisibili da spenti 02 Soffitti piatti, inclinati e strutturati senza limitazioni 03 Linee rette, diagonali e incrociate per ogni design 04 LED CRI 90+ per una resa cromatica naturale e fedele 05 Sistemi dimmer e CCT per regolare colore e intensità 06 Installazione pulita e precisa con finiture a regola d'arte Progetti Realizzati I nostri lavori Soggiorno con LED lineari diagonali in cartongesso a Busca Controsoffitto a doppio livello con profili LED diagonali che creano linee dinamiche. Luce perimetrale e parete TV attrezzata in cartongesso inclusi nel progetto. Guarda il lavoro → FAQ · Illuminazione Lineare Domande frequenti Dove si possono integrare i profili LED lineari? Si possono studiare linee luminose in soffitti, pareti o nicchie in cartongesso. La posizione dipende dalla struttura e dall’effetto desiderato: luce diretta, indiretta o d’accento. Come si evita di vedere i singoli punti LED? La continuità della luce dipende da strip, diffusore e profondità del profilo. Questi elementi vanno scelti insieme, considerando anche la distanza da cui si osserva la linea luminosa. Quando bisogna decidere la posizione delle linee luminose? Prima di chiudere e rifinire il cartongesso, così da predisporre profili, cablaggi e accesso agli alimentatori. Una modifica successiva può richiedere interventi sulle finiture. Altri Servizi ✦Controsoffitti LED→ ▣Pareti Attrezzate→ ◈Frame LED Geometrici→ ⬡Cartongesso Residenziale→ ← Torna alla Home Iniziamo a Collaborare Parliamo deltuo progetto. Raccontaci la tua idea. Lavoriamo a Busca, Cuneo e nei comuni limitrofi. Ti risponderemo entro 24 ore con una valutazione e un preventivo gratuito. Telefono +39 388 999 5326 Zona operativa · Google Maps Busca, Cuneo e dintorni Risposta in Meno di 24 ore Instagram @rino_rinoo Scrivici su WhatsApp→ Nome Completo Email Telefono Descrivi il Progetto Invia Richiesta → I tuoi dati sono al sicuro con noi."
+  }
+ },
+ "redirects": {
+  "/cartongesso-su-misura": [
+   308,
+   "/pareti-attrezzate"
+  ],
+  "/montaggio-cartongesso": [
+   308,
+   "/cartongesso-residenziale"
+  ],
+  "/cartongesso-prezzo-al-mq": [
+   308,
+   "/cartongesso-residenziale"
+  ]
+ },
+ "sitemap": [
+  "https://www.mbcartongesso.com",
+  "https://www.mbcartongesso.com/controsoffitti-led",
+  "https://www.mbcartongesso.com/pareti-attrezzate",
+  "https://www.mbcartongesso.com/frame-led-geometrici",
+  "https://www.mbcartongesso.com/cartongesso-residenziale",
+  "https://www.mbcartongesso.com/illuminazione-lineare",
+  "https://www.mbcartongesso.com/lavori",
+  "https://www.mbcartongesso.com/lavori/soggiorno-led-pennello",
+  "https://www.mbcartongesso.com/lavori/parete-tv-led-indiretto",
+  "https://www.mbcartongesso.com/lavori/frame-led-geometrici",
+  "https://www.mbcartongesso.com/lavori/cucina-soffitto-cassettoni"
+ ],
+ "robotsTxt": "User-Agent: *\nAllow: /\nDisallow: /api/\n\nHost: https://www.mbcartongesso.com\nSitemap: https://www.mbcartongesso.com/sitemap.xml\n",
+ "missing": 404
+}

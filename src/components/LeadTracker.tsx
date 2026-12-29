@@ -22,7 +22,7 @@ export default function LeadTracker() {
       const key = type + window.location.pathname;
       if (Date.now() - (last.get(key) ?? 0) < REPEAT_MS) return;
       last.set(key, Date.now());
-      trackLead(type);
+      trackLead(type, link.dataset.placement ?? "other");
     };
     document.addEventListener("click", onClick, true);
     return () => document.removeEventListener("click", onClick, true);
