@@ -1,6 +1,6 @@
 // Forwards anonymous contact clicks to the owner's private counter (dhurataperbebe.com/admin/leads).
 // Only the kind of contact, the page and the browser type are passed on: no IP, name or message.
-const TYPES = ["whatsapp", "phone"];
+const TYPES = ["whatsapp", "phone", "form_sent", "form_failed"];
 const endpoint =
   process.env.LEADS_ENDPOINT ??
   (process.env.VERCEL_ENV === "production" ? "https://www.dhurataperbebe.com/api/lead" : null);

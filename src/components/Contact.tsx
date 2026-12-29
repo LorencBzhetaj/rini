@@ -1,11 +1,12 @@
 "use client";
-import { useForm, ValidationError } from "@formspree/react";
+import { ValidationError } from "@formspree/react";
+import { useContactForm } from "@/lib/useContactForm";
 import { useLang } from "@/lib/LangContext";
 import { PHONE, WHATSAPP_URL } from "@/lib/data";
 
 export default function Contact() {
   const { lang, t } = useLang();
-  const [state, handleSubmit] = useForm("xrejwpvl");
+  const [state, handleSubmit] = useContactForm();
 
   const badges = [
     {
