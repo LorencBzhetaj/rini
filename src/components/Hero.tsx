@@ -15,6 +15,8 @@ const SCENE = 2;
 const KEEP_FROM = 1.4;
 const DIP_FROM = 1.68;
 const DIP_TO = 0.36;
+// On phones the film is cropped to a tall frame: horizontal centre of the work shown in each of the five scenes.
+const FOCUS = ["44%", "30%", "58%", "86%", "33%"];
 const REDUCED = "(prefers-reduced-motion: reduce)";
 
 export default function Hero() {
@@ -23,6 +25,7 @@ export default function Hero() {
   const still = useRef<HTMLCanvasElement>(null);
   const stoppedByUser = useRef(false);
   const [playing, setPlaying] = useState(false);
+  const [stopped, setStopped] = useState(false);
   const [covered, setCovered] = useState(true);
   const [held, setHeld] = useState(false);
   preload(POSTER, { as: "image", fetchPriority: "high" });
@@ -54,9 +57,12 @@ export default function Hero() {
     const onFrame = (time: number) => {
       const at = time % SCENE;
       const c = still.current;
+      const focus = FOCUS[Math.floor(time / SCENE) % FOCUS.length];
+      v.style.setProperty("--focus-x", focus); // the scene changes under the held frame, so the shift is never seen
       if (c && v.readyState > 1 && at >= KEEP_FROM && at < DIP_FROM) {
         if (c.width !== v.videoWidth) { c.width = v.videoWidth; c.height = v.videoHeight; }
         c.getContext("2d")?.drawImage(v, 0, 0);
+        c.style.setProperty("--focus-x", focus);
         hasStill = true;
       }
       setHeld(hasStill && (at >= DIP_FROM || at < DIP_TO));
@@ -83,6 +89,7 @@ export default function Hero() {
 
   const toggle = () => {
     stoppedByUser.current = playing;
+    setStopped(playing);
     if (playing) video.current?.pause();
     else play();
   };
@@ -97,7 +104,7 @@ export default function Hero() {
         {/* Above the video until it is really running, so there is never a black or empty box. The video itself is never hidden. */}
         {/* eslint-disable-next-line @next/next/no-img-element -- same 28 KB file as the poster, already preloaded */}
         <img className="hero-poster" src={POSTER} alt="" data-covered={covered} />
-        <button type="button" className="hero-toggle" onClick={toggle} aria-label={playing ? t("Metti in pausa il video", "Pause video") : t("Riproduci il video", "Play video")}><Icon name={playing ? "pause" : "play"} /></button>
+        <button type="button" className="hero-toggle" onClick={toggle} aria-label={playing ? t("Metti in pausa il video", "Pause video") : t("Riproduci il video", "Play video")}>{stopped && <Icon name="play" />}</button>
       </div>
       <div className="hero-text">
         <div className="wrap hero-text-inner">
