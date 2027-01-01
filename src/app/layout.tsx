@@ -4,6 +4,7 @@ import Script from "next/script";
 import "./globals.css";
 import { LangProvider } from "@/lib/LangContext";
 import LeadTracker from "@/components/LeadTracker";
+import { OWN_DEVICE_COOKIE } from "@/lib/ownDevice";
 
 const BASE_URL = "https://www.mbcartongesso.com";
 const displayFont = Cormorant_Garamond({ subsets: ["latin"], weight: ["400", "500", "600"], style: ["normal", "italic"], variable: "--font-display", display: "swap" });
@@ -169,6 +170,12 @@ export default function RootLayout({
     <html lang="it" translate="no" className={`${displayFont.variable} ${bodyFont.variable}`}>
       <head>
         <meta name="google" content="notranslate" />
+        {/* Runs before Google Analytics loads: our own browsers are not counted. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `if(document.cookie.includes("${OWN_DEVICE_COOKIE}=1"))window["ga-disable-G-RD2N0DV1T9"]=true`,
+          }}
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
