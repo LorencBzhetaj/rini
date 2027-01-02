@@ -4,12 +4,13 @@ import Image from "next/image";
 import Link from "next/link";
 import { useLang } from "@/lib/LangContext";
 import { PHONE } from "@/lib/data";
+import { SERVICE_LINKS } from "@/lib/serviceLinks";
 import Icon from "./Icon";
 import QuoteLink from "./QuoteLink";
+import ServicesMenu from "./ServicesMenu";
 
+const work = { href: "/lavori", it: "Lavori", en: "Our work" };
 const links = [
-  { href: "/#work", it: "Lavori", en: "Our work" },
-  { href: "/#services", it: "Servizi", en: "Services" },
   { href: "/#why", it: "Chi siamo", en: "About us" },
   { href: "/#contact", it: "Contatti", en: "Contact" },
 ];
@@ -27,6 +28,8 @@ export default function Navbar() {
           <span className="brand-name">M.B Cartongesso</span>
         </Link>
         <nav className="site-nav" aria-label={t("Navigazione principale", "Main navigation")}>
+          <Link href={work.href}>{t(work.it, work.en)}</Link>
+          <ServicesMenu />
           {links.map((link) => <Link href={link.href} key={link.href}>{t(link.it, link.en)}</Link>)}
         </nav>
         <div className="site-controls">
@@ -47,6 +50,11 @@ export default function Navbar() {
           <button type="button" className="icon-button" onClick={close} aria-label={t("Chiudi il menu", "Close menu")}><Icon name="close" /></button>
         </div>
         <nav aria-label={t("Navigazione principale", "Main navigation")}>
+          <Link href={work.href} onClick={close}>{t(work.it, work.en)}</Link>
+          <details className="mobile-services">
+            <summary>{t("Servizi", "Services")}</summary>
+            <ul>{SERVICE_LINKS.map((link) => <li key={link.href}><Link href={link.href} onClick={close}>{t(link.it, link.en)}</Link></li>)}</ul>
+          </details>
           {links.map((link) => <Link href={link.href} onClick={close} key={link.href}>{t(link.it, link.en)}</Link>)}
         </nav>
         <QuoteLink placement="menu" onClick={close} />

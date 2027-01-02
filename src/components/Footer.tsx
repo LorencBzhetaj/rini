@@ -2,20 +2,13 @@
 import Link from "next/link";
 import { useLang } from "@/lib/LangContext";
 import { PHONE, whatsappLink } from "@/lib/data";
+import { SERVICE_LINKS } from "@/lib/serviceLinks";
 import ContactBar from "./ContactBar";
 
-const SERVICE_LINKS = [
-  { href: "/controsoffitti-led", it: "Controsoffitti LED", en: "LED ceilings" },
-  { href: "/pareti-attrezzate", it: "Pareti attrezzate", en: "Feature walls" },
-  { href: "/frame-led-geometrici", it: "Frame LED geometrici", en: "Geometric LED frames" },
-  { href: "/illuminazione-lineare", it: "Illuminazione lineare LED", en: "Linear LED lighting" },
-  { href: "/cartongesso-residenziale", it: "Pareti in cartongesso", en: "Drywall partitions" },
-  { href: "/lavori", it: "Lavori realizzati", en: "Completed projects" },
-];
 const PAGE_LINKS = [
   { href: "/#services", it: "Servizi", en: "Services" },
   { href: "/#why", it: "Chi siamo", en: "About us" },
-  { href: "/#work", it: "Lavori", en: "Work" },
+  { href: "/lavori", it: "Lavori realizzati", en: "Completed projects" },
   { href: "/#contact", it: "Contatti", en: "Contact" },
 ];
 
